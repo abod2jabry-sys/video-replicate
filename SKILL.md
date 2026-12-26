@@ -1,6 +1,6 @@
 ---
 name: video-replicate
-description: Copy the editing of any video precisely. Download or take a reference video, break it into shots, measure its effects frame by frame (timing, position, colour, on-screen text, sound hits), save each effect by name in a catalogue with the reference clip beside our version, apply any saved effect by name to new footage, cut smoothly, design the sound, and cross-check ours against the reference before calling it Final. Use when someone says "copy/replicate this edit", "how was this video edited", "extract the effects", "add this effect to the catalogue", "apply <effect name>", "use the <name> effect at 0:12", "open the effects sheet", "make my video look like this", or pastes a video link with editing intent. Reads Arabic on-screen text. Arabic requests: "قلّد هذا المونتاج", "حلل هذا الفيديو وسوّ مثله", "كيف ممنتج هالفيديو".
+description: Analyse how any video is edited and copy that editing. Breaks a reference into shots, measures its pace, text, effects and sound hits, saves effects by name in a catalogue, applies them to new footage, and checks ours against the reference. Use for "copy/replicate this edit", "how was this video edited", "extract the effects", "apply <effect name>", "open the effects sheet", "make my video look like this", or a video file or link sent with editing intent. Reads Arabic on-screen text. استخدمه عند «حلل هذا الفيديو»، «حلل الرفرنس»، «حلله وسوّ مثله»، «قلّد هذا المونتاج»، «كيف ممنتج هالفيديو»، «طلّع الإفكتات». In this user's requests, "analyse this video" means its EDITING; for a summary of what is said («لخص»، «وش يقول») use a summariser instead.
 ---
 
 # Video replicate
@@ -95,6 +95,15 @@ as a **showreel**, one short moment per effect (`side-hustles` is about 1.5 min 
 and no sound. Their effects are tagged `proven` and are Final by the owner's approval. Before designing a
 scene, look at how the proven one was done (`show EFFECT`: its steps, settings and the scene code in
 `kits/talk-scenes/`), and copy that, not a guess.
+
+## "Analyse this video" / «حلل هذا الفيديو»
+
+1. `adopt` the file (or `fetch` the link), then `study FILE --name NAME --ocr --words` (Arabic speech: `--language ar
+   --model large-v3-turbo`). Run `layers` too when the text matters or it is one take.
+2. Look at every contact sheet, answer the questions at the top of `breakdown.md`, and fill in its rows.
+3. Report in the owner's language, short: what kind of video, pace, how pictures change, text, transitions, sound (on
+   which cuts), and the method to copy. Say what was measured and what was judged from stills.
+4. Stop there unless they asked for a copy. For "make one like it", ask for the voice or footage if none was given.
 
 ## The loop for one effect
 
