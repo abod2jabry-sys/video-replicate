@@ -1,0 +1,170 @@
+{
+  "id": "doc-report-table",
+  "name": "Documentary: company report, then down the table",
+  "format": 1,
+  "description": "A white data page: a small source line, the company name with its ticker, a price line, and a card with a table. After a beat it cuts closer and glides down the table, a green-yellow marker lands on one row, and the page blurs away at the end.",
+  "tags": [
+    {
+      "use": "documentary",
+      "situation": "One line in a company's accounts."
+    },
+    {
+      "use": "proof",
+      "situation": "one line in a company's accounts: a margin, a debt figure, a share count"
+    },
+    {
+      "use": "data",
+      "situation": "a table from a report or a data site"
+    },
+    {
+      "use": "paper desk",
+      "situation": "look family: ink on real paper, marker yellow or red accent"
+    },
+    {
+      "use": "16:9",
+      "situation": "YouTube and other landscape video"
+    }
+  ],
+  "placement": "full screen",
+  "category": "motion",
+  "by": "arizal",
+  "created": "2026-10-10",
+  "width": 1920,
+  "height": 1080,
+  "selfContained": false,
+  "duration": 4.6,
+  "madeBy": "apps/doc-edit/make_templates.py",
+  "sections": [
+    {
+      "id": "theme",
+      "label": "Theme",
+      "always": true,
+      "settings": [
+        {
+          "kind": "theme",
+          "defaults": {
+            "glow": "#c8f51e",
+            "edge": "#1b1c1f",
+            "pale": "#ffffff"
+          }
+        }
+      ]
+    },
+    {
+      "id": "report",
+      "label": "Report",
+      "from": 0,
+      "to": 4.6,
+      "settle": 4.0,
+      "settings": [
+        {
+          "kind": "string",
+          "id": "repSource",
+          "label": "Source (small, top)",
+          "default": "REUTERS",
+          "maxLength": 20
+        },
+        {
+          "kind": "string",
+          "id": "repName",
+          "label": "Company",
+          "default": "Apple Inc",
+          "maxLength": 30
+        },
+        {
+          "kind": "string",
+          "id": "repTicker",
+          "label": "Ticker",
+          "default": "AAPL.O",
+          "maxLength": 12
+        },
+        {
+          "kind": "string",
+          "id": "repPrice",
+          "label": "Price line",
+          "default": "316.85",
+          "maxLength": 14
+        },
+        {
+          "kind": "string",
+          "id": "repTable",
+          "label": "Table title",
+          "default": "Margins (%)",
+          "maxLength": 30
+        },
+        {
+          "kind": "string",
+          "id": "repRows",
+          "label": "Rows: Name:value, separated by |",
+          "default": "Gross Margin (5Y):44.53|Gross Margin (Annual):46.91|Gross Margin (TTM):48.65|Net Profit Margin (5Y):25.99|Net Profit Margin % (Annual):26.92|Net Profit Margin (TTM):27.51|Operating Margin (5Y):30.71|Operating Margin (Annual):31.97",
+          "maxLength": 420
+        },
+        {
+          "kind": "string",
+          "id": "repMark",
+          "label": "Which row to mark (number, 0 for none)",
+          "default": "6",
+          "maxLength": 2
+        },
+        {
+          "kind": "place",
+          "id": "report"
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "label": "Sounds",
+      "always": true,
+      "settings": [
+        {
+          "kind": "sound",
+          "id": "sndClick",
+          "label": "Click",
+          "default": "../../../doc-report-table/assets/sfx/dd-click"
+        },
+        {
+          "kind": "sound",
+          "id": "sndPaper",
+          "label": "Paper",
+          "default": "../../../doc-report-table/assets/sfx/dd-paper"
+        },
+        {
+          "kind": "sound",
+          "id": "sndStroke",
+          "label": "Stroke",
+          "default": "../../../doc-report-table/assets/sfx/dd-stroke"
+        }
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "lane": "graphics",
+      "label": "Report",
+      "from": 0,
+      "to": 4.6,
+      "section": "report"
+    }
+  ],
+  "cues": [
+    {
+      "role": "sndPaper",
+      "at": 0.05,
+      "volume": 0.26,
+      "with": "report"
+    },
+    {
+      "role": "sndClick",
+      "at": 1.3,
+      "volume": 0.26,
+      "with": "report"
+    },
+    {
+      "role": "sndStroke",
+      "at": 2.5,
+      "volume": 0.3,
+      "with": "report"
+    }
+  ]
+}

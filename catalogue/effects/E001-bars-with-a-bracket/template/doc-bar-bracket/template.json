@@ -1,0 +1,156 @@
+{
+  "id": "doc-bar-bracket",
+  "name": "Documentary: bars with a bracket",
+  "format": 1,
+  "description": "Bars rise one after the other while their numbers count up. Then a dashed line runs from the top of the first bar, and a bracket marks the gap up to the last one with your label. Write the bars as Label:number, separated by |.",
+  "tags": [
+    {
+      "use": "documentary",
+      "situation": "A comparison where the gap is the point."
+    },
+    {
+      "use": "data",
+      "situation": "two to six values"
+    },
+    {
+      "use": "dark archive",
+      "situation": "look family: thin light type and lines on black, cold blue accent"
+    },
+    {
+      "use": "16:9",
+      "situation": "YouTube and other landscape video"
+    }
+  ],
+  "placement": "full screen",
+  "category": "motion",
+  "by": "arizal",
+  "created": "2026-10-10",
+  "width": 1920,
+  "height": 1080,
+  "selfContained": false,
+  "duration": 6.0,
+  "madeBy": "apps/doc-edit/make_templates.py",
+  "sections": [
+    {
+      "id": "theme",
+      "label": "Theme",
+      "always": true,
+      "settings": [
+        {
+          "kind": "theme",
+          "defaults": {
+            "glow": "#2b55ff",
+            "edge": "#5f84ff",
+            "pale": "#ffffff"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bars",
+      "label": "Bars",
+      "from": 0,
+      "to": 6.0,
+      "settle": 4.2,
+      "settings": [
+        {
+          "kind": "string",
+          "id": "barTitle",
+          "label": "Title",
+          "default": "Money spent on data centres, $ billion",
+          "maxLength": 60
+        },
+        {
+          "kind": "string",
+          "id": "barData",
+          "label": "Bars: Label:number, separated by |",
+          "default": "2019:12|2021:28|2023:95|2025:310",
+          "maxLength": 120
+        },
+        {
+          "kind": "string",
+          "id": "barNote",
+          "label": "Label on the bracket",
+          "default": "26 times more",
+          "maxLength": 22
+        },
+        {
+          "kind": "place",
+          "id": "bars"
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "label": "Sounds",
+      "always": true,
+      "settings": [
+        {
+          "kind": "sound",
+          "id": "sndImpact",
+          "label": "Impact",
+          "default": "../../../doc-bar-bracket/assets/sfx/dd-impact"
+        },
+        {
+          "kind": "sound",
+          "id": "sndStroke",
+          "label": "Stroke",
+          "default": "../../../doc-bar-bracket/assets/sfx/dd-stroke"
+        },
+        {
+          "kind": "sound",
+          "id": "sndTick",
+          "label": "Tick",
+          "default": "../../../doc-bar-bracket/assets/sfx/dd-tick"
+        }
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "lane": "graphics",
+      "label": "Bars",
+      "from": 0,
+      "to": 6.0,
+      "section": "bars"
+    }
+  ],
+  "cues": [
+    {
+      "role": "sndTick",
+      "at": 0.5,
+      "volume": 0.36,
+      "with": "bars"
+    },
+    {
+      "role": "sndTick",
+      "at": 0.85,
+      "volume": 0.36,
+      "with": "bars"
+    },
+    {
+      "role": "sndTick",
+      "at": 1.2,
+      "volume": 0.36,
+      "with": "bars"
+    },
+    {
+      "role": "sndTick",
+      "at": 1.55,
+      "volume": 0.36,
+      "with": "bars"
+    },
+    {
+      "role": "sndStroke",
+      "at": 3.0,
+      "volume": 0.3,
+      "with": "bars"
+    },
+    {
+      "role": "sndImpact",
+      "at": 3.5,
+      "volume": 0.3,
+      "with": "bars"
+    }
+  ]
+}

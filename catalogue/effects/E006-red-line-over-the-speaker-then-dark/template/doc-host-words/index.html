@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"glow","type":"color","label":"Glow","default":"#ff1622"},{"id":"edge","type":"color","label":"Edge","default":"#5f84ff"},{"id":"pale","type":"color","label":"Highlight","default":"#ffffff"},{"id":"backgroundVisible","type":"boolean","label":"Show background","default":true},{"id":"backgroundSegments","type":"string","label":"Shown during","default":"","maxLength":400},{"id":"backgroundShift","type":"number","label":"Moved by","default":0,"min":-5,"max":5,"step":0.01},{"id":"bgMode","type":"enum","label":"Background","default":"template","options":["template","color","image","video","none"]},{"id":"bgColor","type":"color","label":"Colour","default":"#101014"},{"id":"bgImage","type":"string","label":"Image","default":"","maxLength":300},{"id":"bgVideo","type":"string","label":"Video","default":"","maxLength":300},{"id":"bgVideoLen","type":"number","label":"Video length","default":0,"min":0,"max":36000,"step":0.001},{"id":"bgVideoSound","type":"boolean","label":"Play the video&#39;s own sound","default":false},{"id":"backgroundX","type":"number","label":"Left / right","default":0,"min":-700,"max":700,"step":5},{"id":"backgroundY","type":"number","label":"Up / down","default":0,"min":-400,"max":400,"step":5},{"id":"backgroundScale","type":"number","label":"Size","default":1,"min":0.3,"max":2,"step":0.05},{"id":"wordsVisible","type":"boolean","label":"Show words","default":true},{"id":"wordsSegments","type":"string","label":"Shown during","default":"","maxLength":400},{"id":"wordsShift","type":"number","label":"Moved by","default":0,"min":-5,"max":5,"step":0.01},{"id":"wordsSpeed","type":"number","label":"Speed","default":1,"min":0.25,"max":3,"step":0.05},{"id":"wordsIn","type":"enum","label":"Entrance","default":"own","options":["own","fade","rise","pop","none"]},{"id":"wordsInDur","type":"number","label":"Entrance length","default":0.5,"min":0.1,"max":2,"step":0.05},{"id":"wordsOut","type":"enum","label":"Exit","default":"none","options":["none","fade","drop","shrink"]},{"id":"wordsOutDur","type":"number","label":"Exit length","default":0.4,"min":0.1,"max":2,"step":0.05},{"id":"hostWords","type":"string","label":"Sentence (mark the key words with [ ])","default":"[CHINA] has already [WON]","maxLength":90},{"id":"wordsX","type":"number","label":"Left / right","default":0,"min":-700,"max":700,"step":5},{"id":"wordsY","type":"number","label":"Up / down","default":0,"min":-400,"max":400,"step":5},{"id":"wordsScale","type":"number","label":"Size","default":1,"min":0.3,"max":2,"step":0.05},{"id":"sndBoom","type":"enum","label":"Boom","default":"assets/kit/../../../doc-host-words/assets/sfx/dd-boom.mp3","options":["assets/kit/move.mp3","assets/kit/rise.mp3","assets/kit/shimmer.mp3","assets/kit/bubble.mp3","assets/kit/pan.mp3","assets/kit/sub.mp3","assets/kit/success.mp3","assets/kit/error.mp3","assets/kit/suck.mp3","assets/kit/riser.mp3","assets/kit/glass.mp3","assets/kit/burst.mp3","assets/kit/n0.mp3","assets/kit/n1.mp3","assets/kit/n2.mp3","assets/kit/n3.mp3","assets/kit/n4.mp3","assets/kit/n5.mp3","assets/kit/t0.mp3","assets/kit/t1.mp3","assets/kit/t2.mp3"]},{"id":"cue0At","type":"number","label":"Sound at","default":2,"min":0,"max":5,"step":0.01},{"id":"cue0Dur","type":"number","label":"Sound kept for","default":0,"min":0,"max":30,"step":0.01},{"id":"cue0On","type":"boolean","label":"Sound on","default":true},{"id":"only","type":"string","label":"Draw only","default":"","maxLength":40},{"id":"partSpans","type":"string","label":"Part times","default":"{\"words\":[0,5,3.2]}","maxLength":29},{"id":"videoLength","type":"number","label":"Video length","default":5,"min":0,"max":36000,"step":0.001},{"id":"clipFrom","type":"number","label":"Clip from","default":0,"min":0,"max":5,"step":0.0001},{"id":"clipLen","type":"number","label":"Clip length","default":0,"min":0,"max":5,"step":0.0001}]'>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="shared/gsap.min.js"></script>
+<link rel="stylesheet" href="doc.css" />
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="5.0" data-width="1920" data-height="1080">
+  <div class="sec" id="bg" data-section="background"><video id="hwv" class="clip k-bgv" src="assets/hw-talk.mp4" data-start="0" data-duration="5" data-track-index="1" muted playsinline></video></div>
+  <div class="sec" data-section="words"><div class="hw"><div id="hw_dim"></div><div id="hw_band"></div><div id="hw_black"><div id="hw_grain"></div></div><div id="hw_t"></div></div></div>
+  <div id="grain"></div>
+  <!--CUES-->
+      <audio id="cue0" class="clip" data-var-src="sndBoom" src="assets/kit/../../../doc-host-words/assets/sfx/dd-boom.mp3" data-start="2.000" data-duration="1.900" data-track-index="10" data-volume="0.16"></audio>
+      <!--/CUES-->
+</div>
+<script src="shared/kit.js"></script>
+<script src="shared/icons.js"></script>
+<script src="doc.js"></script>
+<script>
+  // The picture is drawn by doc.js from the editor's settings (V). The part reads its own frame through the kit.
+  const K = Kit, V = K.V;
+  window.DOC.value = (id) => V[id];
+  window.DOC.at = (id, f) => K.at("words", f);
+  window.__timelines = window.__timelines || {};
+  window.__timelines["main"] = K.run({ frames: 150, render(f) { window.DOC.render(f); } });
+</script>
+</body>
+</html>

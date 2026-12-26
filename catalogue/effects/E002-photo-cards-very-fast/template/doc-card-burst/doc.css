@@ -1,0 +1,10 @@
+@font-face { font-family: Inter; src: url(assets/inter.woff2); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1920px; height: 1080px; background: #000; overflow: hidden; }
+#root { position: relative; width: 1920px; height: 1080px; overflow: hidden; color: #fff; font-family: Inter, sans-serif; font-weight: 700; --mark: #2b55ff; --ink: #e9f08c; --line: #5f84ff; }
+.sec { position: absolute; inset: 0; } [data-hidden] { display: none !important; }
+.k-bgv { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#bg { background: #000; }
+#grain { position: absolute; inset: -40px; background: url(assets/grain.png); opacity: 0.07; mix-blend-mode: overlay; pointer-events: none; }
+.cards { position: absolute; inset: 0; background: #000; overflow: hidden; }
+.cardp { position: absolute; left: 260px; top: 150px; width: 1400px; height: 780px; border-radius: 26px; overflow: hidden; box-shadow: 0 0 0 3px #ffffff59; } .cardp img { width: 100%; height: 100%; object-fit: cover; display: block; transform-origin: 50% 50%; }

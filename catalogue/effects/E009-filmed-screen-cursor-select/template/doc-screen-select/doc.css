@@ -1,0 +1,15 @@
+@font-face { font-family: Inter; src: url(assets/inter.woff2); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1920px; height: 1080px; background: #000; overflow: hidden; }
+#root { position: relative; width: 1920px; height: 1080px; overflow: hidden; color: #fff; font-family: Inter, sans-serif; font-weight: 700; --mark: #2b55ff; --ink: #e9f08c; --line: #5f84ff; }
+.sec { position: absolute; inset: 0; } [data-hidden] { display: none !important; }
+.k-bgv { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#bg { background: #000; }
+#grain { position: absolute; inset: -40px; background: url(assets/grain.png); opacity: 0.07; mix-blend-mode: overlay; pointer-events: none; }
+.crt { position: absolute; inset: 0; background: #000; overflow: hidden; }
+.crt::after { content: ""; position: absolute; z-index: 3; inset: 0; background: repeating-linear-gradient(0deg, #00000000 0 3px, #0000002e 3px 4px); box-shadow: inset 0 0 220px 30px #000000cc; }
+.scr { position: absolute; left: 0; top: 0; width: 3000px; transform-origin: 0 0; }
+.page { width: 3000px; font: 700 78px/1.92 "Courier New", Courier, monospace; letter-spacing: 0.01em; color: var(--ink); text-shadow: 0 0 10px #ffffff59; filter: blur(0.7px); }
+.page p { margin: 0 0 150px; }
+.page u { text-decoration: none; white-space: nowrap; background: linear-gradient(var(--mark), var(--mark)) no-repeat 0 50% / 0% 62%; padding: 0 6px; margin: 0 -6px; }
+.cur { position: absolute; z-index: 1; width: 44px; height: 64px; }

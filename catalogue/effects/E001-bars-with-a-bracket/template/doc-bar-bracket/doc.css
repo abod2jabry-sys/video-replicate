@@ -1,0 +1,11 @@
+@font-face { font-family: Inter; src: url(assets/inter.woff2); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1920px; height: 1080px; background: #000; overflow: hidden; }
+#root { position: relative; width: 1920px; height: 1080px; overflow: hidden; color: #fff; font-family: Inter, sans-serif; font-weight: 700; --mark: #2b55ff; --ink: #e9f08c; --line: #5f84ff; }
+.sec { position: absolute; inset: 0; } [data-hidden] { display: none !important; }
+.k-bgv { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#bg { background: #000; }
+#grain { position: absolute; inset: -40px; background: url(assets/grain.png); opacity: 0.07; mix-blend-mode: overlay; pointer-events: none; }
+.plot { position: absolute; inset: 0; overflow: hidden; background: #000; } #bars { position: absolute; inset: 0; width: 100%; height: 100%; transform-origin: 50% 50%; }
+.ax { font: 500 30px/1 ui-monospace, Menlo, monospace; fill: #c9c9cf; } #br_t { fill: var(--ink); font-size: 36px; } .bv { fill: var(--ink); font: 700 44px/1 Inter, sans-serif; } .bb { fill: var(--line); } .bb.last { fill: var(--mark); }
+#br_k, #br_d { stroke: var(--ink); fill: none; } #br_n { fill: var(--ink); font: 800 54px/1 Inter, sans-serif; }

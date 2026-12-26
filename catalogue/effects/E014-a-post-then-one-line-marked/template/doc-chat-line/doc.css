@@ -1,0 +1,22 @@
+@font-face { font-family: Inter; src: url(assets/inter.woff2); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1920px; height: 1080px; background: #000; overflow: hidden; }
+#root { position: relative; width: 1920px; height: 1080px; overflow: hidden; color: #fff; font-family: Inter, sans-serif; font-weight: 700; --mark: #2b55ff; --ink: #e9f08c; --line: #5f84ff; }
+.sec { position: absolute; inset: 0; } [data-hidden] { display: none !important; }
+.k-bgv { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#bg { background: #000; }
+#grain { position: absolute; inset: -40px; background: url(assets/grain.png); opacity: 0.07; mix-blend-mode: overlay; pointer-events: none; }
+.chat { position: absolute; inset: 0; background: #000; overflow: hidden; }
+#cw { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 50% 50%; color: #e9e9ecff; font: 500 19px/1.4 Inter, sans-serif; }
+#cw .who { position: absolute; left: 660px; top: 238px; font-weight: 700; } #cw .say { position: absolute; left: 660px; top: 290px; width: 620px; }
+#cw .card { position: absolute; left: 660px; top: 352px; width: 620px; height: 470px; border-radius: 22px; background: var(--ink); color: var(--line); }
+#cw .ask { position: absolute; right: 54px; top: 118px; font-size: 17px; } #cw .app { position: absolute; left: 54px; top: 250px; font-weight: 700; font-size: 17px; } #cw .st { position: absolute; left: 54px; top: 304px; font-size: 16px; opacity: 0.6; }
+#cw .l1 { position: absolute; left: 54px; top: 356px; right: 40px; font-size: 16.5px; white-space: nowrap; overflow: hidden; } #cw .l2 { position: absolute; left: 54px; top: 388px; font-size: 16.5px; opacity: 0.62; } #cw .ft { position: absolute; left: 660px; top: 846px; font-size: 15px; opacity: 0.7; }
+#cx { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+#cc { position: absolute; left: 150px; top: -40px; width: 2400px; height: 760px; border-radius: 0 0 0 40px; background: linear-gradient(180deg, #d9d9dcff, var(--ink) 30%); color: var(--line); transform-origin: 0 0; box-shadow: 0 30px 80px #00000099; }
+#cc .app { position: absolute; left: 170px; top: 196px; font: 700 58px/1 Inter, sans-serif; display: flex; align-items: center; gap: 26px; } #cc .app i { width: 66px; height: 66px; border-radius: 16px; background: var(--line); display: grid; place-items: center; color: var(--ink); font: 800 40px/1 Inter, sans-serif; font-style: normal; }
+#cc .st { position: absolute; left: 176px; top: 374px; font: 500 52px/1 Inter, sans-serif; opacity: 0.55; }
+#cc .l1 { position: absolute; left: 150px; top: 520px; font: 500 64px/1.2 Inter, sans-serif; white-space: nowrap; -webkit-mask-image: linear-gradient(90deg, #000 0 42%, #0006 62%, #0003 100%); mask-image: linear-gradient(90deg, #000 0 42%, #0006 62%, #0003 100%); }
+#cc .l1 u { text-decoration: none; background: linear-gradient(var(--mark), var(--mark)) no-repeat 0 50% / 0% 92%; padding: 0 10px; margin: 0 -10px; }
+#cc .l2 { position: absolute; left: 150px; top: 640px; font: 500 58px/1.2 Inter, sans-serif; opacity: 0.42; white-space: nowrap; }
+#cf { position: absolute; left: 150px; top: 790px; font: 600 40px/1 Inter, sans-serif; color: #8d8d95ff; white-space: nowrap; }

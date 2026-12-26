@@ -1,0 +1,15 @@
+@font-face { font-family: Inter; src: url(assets/inter.woff2); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1920px; height: 1080px; background: #000; overflow: hidden; }
+#root { position: relative; width: 1920px; height: 1080px; overflow: hidden; color: #fff; font-family: Inter, sans-serif; font-weight: 700; --mark: #2b55ff; --ink: #e9f08c; --line: #5f84ff; }
+.sec { position: absolute; inset: 0; } [data-hidden] { display: none !important; }
+.k-bgv { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#bg { background: #000; }
+#grain { position: absolute; inset: -40px; background: url(assets/grain.png); opacity: 0.07; mix-blend-mode: overlay; pointer-events: none; }
+.rep { position: absolute; inset: 0; background: var(--ink); overflow: hidden; color: var(--line); }
+#rp { position: absolute; left: 0; top: 0; width: 1920px; transform-origin: 50% 0; font-family: Inter, sans-serif; }
+#rp .src { position: absolute; left: 560px; top: 150px; font: 700 15px/1 Inter, sans-serif; letter-spacing: 0.12em; display: flex; gap: 10px; align-items: center; } #rp .src i { width: 18px; height: 18px; border-radius: 50%; border: 3px dotted #f08a3cff; }
+#rp .nm { position: absolute; left: 560px; top: 196px; font: 600 34px/1 Inter, sans-serif; } #rp .nm small { font: 500 15px/1 Inter, sans-serif; opacity: 0.55; margin-left: 12px; }
+#rp .tg { position: absolute; left: 566px; top: 252px; font: 500 13px/1 Inter, sans-serif; opacity: 0.5; } #rp .pr { position: absolute; left: 560px; top: 306px; font: 600 30px/1 Inter, sans-serif; } #rp .pr small { font: 500 13px/1 Inter, sans-serif; opacity: 0.5; margin-left: 10px; }
+#rp .card { position: absolute; left: 584px; top: 396px; width: 760px; padding: 34px 40px 30px; border-radius: 10px; box-shadow: 0 4px 34px #00000024, 0 0 0 1px #0000000f; background: #ffffffff; }
+#rp .card h2 { margin: 0 0 30px; font: 600 28px/1 Inter, sans-serif; } #rp .hd, #rp .rw { display: flex; justify-content: space-between; padding: 13px 8px; font: 500 15px/1 Inter, sans-serif; } #rp .hd { opacity: 0.45; font-size: 12px; } #rp .rw { border-top: 1px solid #0000000f; background: linear-gradient(var(--mark), var(--mark)) no-repeat 0 50% / 0% 100%; } #rp .rw span:first-child { opacity: 0.6; } #rp .rw.on span:first-child { opacity: 1; }

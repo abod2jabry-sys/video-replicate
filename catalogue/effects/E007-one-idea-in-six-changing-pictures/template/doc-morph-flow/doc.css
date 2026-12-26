@@ -1,0 +1,12 @@
+@font-face { font-family: Inter; src: url(assets/inter.woff2); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1920px; height: 1080px; background: #000; overflow: hidden; }
+#root { position: relative; width: 1920px; height: 1080px; overflow: hidden; color: #fff; font-family: Inter, sans-serif; font-weight: 700; --mark: #2b55ff; --ink: #e9f08c; --line: #5f84ff; }
+.sec { position: absolute; inset: 0; } [data-hidden] { display: none !important; }
+.k-bgv { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#bg { background: #000; }
+#grain { position: absolute; inset: -40px; background: url(assets/grain.png); opacity: 0.07; mix-blend-mode: overlay; pointer-events: none; }
+.flow { position: absolute; inset: 0; background: #000; overflow: hidden; } #fsvg { position: absolute; inset: 0; width: 100%; height: 100%; }
+#cal { position: absolute; inset: 0; background: #000; display: grid; grid-template-columns: repeat(6, 210px); gap: 60px 70px; place-content: center; }
+.mon { height: 250px; background: #f3f3f5ff; border-radius: 6px; padding: 14px; position: relative; } .mon b { font: 700 24px/1 Inter, sans-serif; color: #17181cff; } .mon i { position: absolute; left: 14px; right: 14px; top: 56px; bottom: 14px; background: repeating-linear-gradient(0deg, #00000014 0 2px, #0000 2px 30px), repeating-linear-gradient(90deg, #00000014 0 2px, #0000 2px 26px); } .mon u { position: absolute; left: 18px; right: 18px; height: 5px; background: var(--line); transform-origin: 0 50%; border-radius: 3px; }
+#peel { position: absolute; left: 0; top: 0; width: 0; height: 0; background: linear-gradient(135deg, #0000 0 49.8%, #2a2a2eff 50%, #8f8f96ff 56%, #e9e9ecff 66%, #ffffffff 78%); filter: drop-shadow(18px 18px 40px #000000cc); }

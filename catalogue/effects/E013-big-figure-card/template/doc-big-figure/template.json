@@ -1,0 +1,142 @@
+{
+  "id": "doc-big-figure",
+  "name": "Documentary: big figure card",
+  "format": 1,
+  "description": "One huge number on white. It counts up fast and lands, a thick line draws under it, then one line says what it is and a small line names the source. For the number that must land.",
+  "tags": [
+    {
+      "use": "documentary",
+      "situation": "The single number the viewer must remember."
+    },
+    {
+      "use": "data",
+      "situation": "a price, a count, a percentage, a loss"
+    },
+    {
+      "use": "paper",
+      "situation": "any topic; a bright break between dark scenes"
+    },
+    {
+      "use": "paper desk",
+      "situation": "look family: ink on real paper, marker yellow or red accent"
+    },
+    {
+      "use": "16:9",
+      "situation": "YouTube and other landscape video"
+    }
+  ],
+  "placement": "full screen",
+  "category": "text",
+  "by": "arizal",
+  "created": "2026-10-10",
+  "width": 1920,
+  "height": 1080,
+  "selfContained": false,
+  "duration": 4.5,
+  "madeBy": "apps/doc-edit/make_templates.py",
+  "sections": [
+    {
+      "id": "theme",
+      "label": "Theme",
+      "always": true,
+      "settings": [
+        {
+          "kind": "theme",
+          "defaults": {
+            "glow": "#ff3b30",
+            "edge": "#0c0c0e",
+            "pale": "#f4f3ef"
+          }
+        }
+      ]
+    },
+    {
+      "id": "figure",
+      "label": "Figure",
+      "from": 0,
+      "to": 4.5,
+      "settle": 2.2,
+      "settings": [
+        {
+          "kind": "string",
+          "id": "figText",
+          "label": "The number (with its sign or unit)",
+          "default": "$5.2 trillion",
+          "maxLength": 18
+        },
+        {
+          "kind": "string",
+          "id": "figLabel",
+          "label": "What it is",
+          "default": "promised to AI data centres by 2030",
+          "maxLength": 70
+        },
+        {
+          "kind": "string",
+          "id": "figSource",
+          "label": "Source, small",
+          "default": "Source: company filings and analyst estimates, 2025",
+          "maxLength": 90
+        },
+        {
+          "kind": "place",
+          "id": "figure"
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "label": "Sounds",
+      "always": true,
+      "settings": [
+        {
+          "kind": "sound",
+          "id": "sndImpact",
+          "label": "Impact",
+          "default": "../../../doc-big-figure/assets/sfx/dd-impact"
+        },
+        {
+          "kind": "sound",
+          "id": "sndRoll",
+          "label": "Roll",
+          "default": "../../../doc-big-figure/assets/sfx/dd-roll"
+        },
+        {
+          "kind": "sound",
+          "id": "sndStroke",
+          "label": "Stroke",
+          "default": "../../../doc-big-figure/assets/sfx/dd-stroke"
+        }
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "lane": "graphics",
+      "label": "Figure",
+      "from": 0,
+      "to": 4.5,
+      "section": "figure"
+    }
+  ],
+  "cues": [
+    {
+      "role": "sndRoll",
+      "at": 0.2,
+      "volume": 0.2,
+      "with": "figure"
+    },
+    {
+      "role": "sndImpact",
+      "at": 1.4,
+      "volume": 0.34,
+      "with": "figure"
+    },
+    {
+      "role": "sndStroke",
+      "at": 1.6,
+      "volume": 0.3,
+      "with": "figure"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "doc-paper-marker",
+  "name": "Documentary: newspaper column, marker",
+  "format": 1,
+  "description": "One newspaper column, very close and full from top to bottom, with a rule and the blurred neighbouring columns at both sides. A marker runs over the words you put in [square brackets]. Use | for a new paragraph. The columns around it are filled from the second text.",
+  "tags": [
+    {
+      "use": "documentary",
+      "situation": "A figure or a sentence that comes from the press, a court paper or a company statement."
+    },
+    {
+      "use": "proof",
+      "situation": "showing where a number comes from"
+    },
+    {
+      "use": "paper",
+      "situation": "print sources, history, finance"
+    },
+    {
+      "use": "paper desk",
+      "situation": "look family: ink on real paper, marker yellow or red accent"
+    },
+    {
+      "use": "16:9",
+      "situation": "YouTube and other landscape video"
+    }
+  ],
+  "placement": "full screen",
+  "category": "motion",
+  "by": "arizal",
+  "created": "2026-10-10",
+  "width": 1920,
+  "height": 1080,
+  "selfContained": false,
+  "duration": 5.0,
+  "madeBy": "apps/doc-edit/make_templates.py",
+  "sections": [
+    {
+      "id": "theme",
+      "label": "Theme",
+      "always": true,
+      "settings": [
+        {
+          "kind": "theme",
+          "defaults": {
+            "glow": "#d9f21c",
+            "edge": "#101014",
+            "pale": "#ffffff"
+          }
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "label": "Newspaper",
+      "from": 0,
+      "to": 5.0,
+      "settle": 0.3,
+      "settings": [
+        {
+          "kind": "string",
+          "id": "paperText",
+          "label": "The column (mark the key words with [ ], new paragraph with |)",
+          "default": "The bankers, led by two of the largest firms on the street, increased their offer for the young browser maker to $28 a share yesterday, raising the deal's worth to [$2.9 billion.]|The offer price is $3 above where the shares closed on Monday, before rumors of the offer surfaced. The price was raised from the $24 to $26 range set last week.",
+          "maxLength": 560
+        },
+        {
+          "kind": "string",
+          "id": "paperFill",
+          "label": "Text for the columns around it",
+          "default": "she said the lodge had never asked her lawyers for it both ways. The lawyers, she held, told the company they would have done the same. He never filed a motion. If the offer succeeds, the firm would be among the most highly leveraged of the year. Analysts expect the board to meet with advisers this week. Its shares rose 12 percent on rumors of the bid yesterday, and trading was halted twice before the close.",
+          "maxLength": 620
+        },
+        {
+          "kind": "place",
+          "id": "paper"
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "label": "Sounds",
+      "always": true,
+      "settings": [
+        {
+          "kind": "sound",
+          "id": "sndPaper",
+          "label": "Paper",
+          "default": "../../../doc-paper-marker/assets/sfx/dd-paper"
+        },
+        {
+          "kind": "sound",
+          "id": "sndStroke",
+          "label": "Stroke",
+          "default": "../../../doc-paper-marker/assets/sfx/dd-stroke"
+        }
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "lane": "graphics",
+      "label": "Newspaper",
+      "from": 0,
+      "to": 5.0,
+      "section": "paper"
+    }
+  ],
+  "cues": [
+    {
+      "role": "sndPaper",
+      "at": 0.02,
+      "volume": 0.4,
+      "with": "paper"
+    },
+    {
+      "role": "sndStroke",
+      "at": 0.6,
+      "volume": 0.36,
+      "with": "paper"
+    }
+  ]
+}

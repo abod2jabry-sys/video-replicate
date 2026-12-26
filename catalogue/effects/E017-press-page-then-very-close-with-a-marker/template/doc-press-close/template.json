@@ -1,0 +1,168 @@
+{
+  "id": "doc-press-close",
+  "name": "Documentary: press page, then very close with a marker",
+  "format": 1,
+  "description": "A white press release seen whole: a small seal and office line, a serif headline, the date and grey paragraphs, with a slow push. Hard cut very close: the end of the headline at the top, a rule, and the first paragraph so large it runs off both sides, where a green-yellow marker runs along the key phrase.",
+  "tags": [
+    {
+      "use": "documentary",
+      "situation": "Official words that must be shown exactly: a court result, a government statement, a filing."
+    },
+    {
+      "use": "proof",
+      "situation": "a court result, a government statement, a company filing, a press release"
+    },
+    {
+      "use": "paper",
+      "situation": "official words that must be shown exactly"
+    },
+    {
+      "use": "paper desk",
+      "situation": "look family: ink on real paper, marker yellow or red accent"
+    },
+    {
+      "use": "16:9",
+      "situation": "YouTube and other landscape video"
+    }
+  ],
+  "placement": "full screen",
+  "category": "motion",
+  "by": "arizal",
+  "created": "2026-10-10",
+  "width": 1920,
+  "height": 1080,
+  "selfContained": false,
+  "duration": 5.0,
+  "madeBy": "apps/doc-edit/make_templates.py",
+  "sections": [
+    {
+      "id": "theme",
+      "label": "Theme",
+      "always": true,
+      "settings": [
+        {
+          "kind": "theme",
+          "defaults": {
+            "glow": "#c8f51e",
+            "edge": "#1c1c1f",
+            "pale": "#ffffff"
+          }
+        }
+      ]
+    },
+    {
+      "id": "press",
+      "label": "Press page",
+      "from": 0,
+      "to": 5.0,
+      "settle": 4.4,
+      "settings": [
+        {
+          "kind": "string",
+          "id": "pressOrg",
+          "label": "Office line",
+          "default": "Office of Public Affairs",
+          "maxLength": 40
+        },
+        {
+          "kind": "string",
+          "id": "pressHead",
+          "label": "Headline",
+          "default": "Former Engineer Found Guilty of Economic Espionage and Theft of Confidential Technology",
+          "maxLength": 120
+        },
+        {
+          "kind": "string",
+          "id": "pressDate",
+          "label": "Date",
+          "default": "January 30",
+          "maxLength": 24
+        },
+        {
+          "kind": "string",
+          "id": "pressBody",
+          "label": "First paragraph (mark the key phrase with [ ])",
+          "default": "Yesterday, a former [software engineer was convicted] on seven counts of economic espionage and seven counts of theft of trade secrets for stealing thousands of pages of confidential information containing trade secrets related to the company's technology for the benefit of a rival. The jury's verdict follows an 11-day trial before a district judge.",
+          "maxLength": 520
+        },
+        {
+          "kind": "string",
+          "id": "pressMore",
+          "label": "Second paragraph",
+          "default": "This conviction exposes a calculated breach of trust involving some of the most advanced technology in the world at a critical moment in its development, the office said in a statement after the verdict was read.",
+          "maxLength": 400
+        },
+        {
+          "kind": "place",
+          "id": "press"
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "label": "Sounds",
+      "always": true,
+      "settings": [
+        {
+          "kind": "sound",
+          "id": "sndClick",
+          "label": "Click",
+          "default": "../../../doc-press-close/assets/sfx/dd-click"
+        },
+        {
+          "kind": "sound",
+          "id": "sndPaper",
+          "label": "Paper",
+          "default": "../../../doc-press-close/assets/sfx/dd-paper"
+        },
+        {
+          "kind": "sound",
+          "id": "sndStroke",
+          "label": "Stroke",
+          "default": "../../../doc-press-close/assets/sfx/dd-stroke"
+        },
+        {
+          "kind": "sound",
+          "id": "sndTick",
+          "label": "Tick",
+          "default": "../../../doc-press-close/assets/sfx/dd-tick"
+        }
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "lane": "graphics",
+      "label": "Press page",
+      "from": 0,
+      "to": 5.0,
+      "section": "press"
+    }
+  ],
+  "cues": [
+    {
+      "role": "sndPaper",
+      "at": 0.05,
+      "volume": 0.3,
+      "with": "press"
+    },
+    {
+      "role": "sndClick",
+      "at": 1.28,
+      "volume": 0.28,
+      "with": "press"
+    },
+    {
+      "role": "sndStroke",
+      "at": 1.73,
+      "volume": 0.34,
+      "with": "press"
+    },
+    {
+      "role": "sndTick",
+      "at": 3.13,
+      "volume": 0.22,
+      "with": "press"
+    }
+  ]
+}

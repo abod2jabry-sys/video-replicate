@@ -1,0 +1,118 @@
+{
+  "id": "doc-phrase-lock",
+  "name": "Documentary: one phrase, many articles",
+  "format": 1,
+  "description": "One phrase sits in a highlight and never moves, while the article around it is swapped about nine times a second, each time in another typeface, on crumpled paper with soft edges. It says: everybody wrote this. The last article holds for a moment.",
+  "tags": [
+    {
+      "use": "documentary",
+      "situation": "A phrase the whole press repeated, a label that stuck to a person, company or country."
+    },
+    {
+      "use": "proof",
+      "situation": "showing that many sources said the same words"
+    },
+    {
+      "use": "paper",
+      "situation": "headlines, media coverage, public opinion"
+    },
+    {
+      "use": "paper desk",
+      "situation": "look family: ink on real paper, marker yellow or red accent"
+    },
+    {
+      "use": "16:9",
+      "situation": "YouTube and other landscape video"
+    }
+  ],
+  "placement": "full screen",
+  "category": "motion",
+  "by": "arizal",
+  "created": "2026-10-10",
+  "width": 1920,
+  "height": 1080,
+  "selfContained": false,
+  "duration": 6.5,
+  "madeBy": "apps/doc-edit/make_templates.py",
+  "sections": [
+    {
+      "id": "theme",
+      "label": "Theme",
+      "always": true,
+      "settings": [
+        {
+          "kind": "theme",
+          "defaults": {
+            "glow": "#e4da7c",
+            "edge": "#151412",
+            "pale": "#ffffff"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lock",
+      "label": "Articles",
+      "from": 0,
+      "to": 6.5,
+      "settle": 6.0,
+      "settings": [
+        {
+          "kind": "string",
+          "id": "lockPhrase",
+          "label": "The phrase that stays",
+          "default": "happy nation",
+          "maxLength": 28
+        },
+        {
+          "kind": "string",
+          "id": "lockLines",
+          "label": "Words around it, one article per | (put [] where the phrase goes)",
+          "default": "declared itself a [] After years|the idea of a [] in the modern|concept of a [] has puzzled|Headline: A [] at last|the pursuit of a [] is often|the promise of [], fostering|a truly [] is one with|the search for [] may yet|the image of a [] is explored|they call it the [] today",
+          "maxLength": 520
+        },
+        {
+          "kind": "string",
+          "id": "lockFill",
+          "label": "Filler text for the other lines",
+          "default": "has declared itself after years of internal debate and philosophers for centuries with factors such as social trust well-being strong institutions and economic stability. Despite facing criticism it has drawn international attention, building on efforts of peace and shared lenses, examining their impact on collective life. It extends beyond circles encompassing elements of discussions centered on national relations and society",
+          "maxLength": 700
+        },
+        {
+          "kind": "place",
+          "id": "lock"
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "label": "Sounds",
+      "always": true,
+      "settings": [
+        {
+          "kind": "sound",
+          "id": "sndRun",
+          "label": "Run",
+          "default": "../../../doc-phrase-lock/assets/sfx/dd-run"
+        }
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "lane": "graphics",
+      "label": "Articles",
+      "from": 0,
+      "to": 6.5,
+      "section": "lock"
+    }
+  ],
+  "cues": [
+    {
+      "role": "sndRun",
+      "at": 0.0,
+      "volume": 0.5,
+      "with": "lock"
+    }
+  ]
+}

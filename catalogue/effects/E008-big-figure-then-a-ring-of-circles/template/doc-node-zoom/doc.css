@@ -1,0 +1,13 @@
+@font-face { font-family: Inter; src: url(assets/inter.woff2); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1920px; height: 1080px; background: #000; overflow: hidden; }
+#root { position: relative; width: 1920px; height: 1080px; overflow: hidden; color: #fff; font-family: Inter, sans-serif; font-weight: 700; --mark: #2b55ff; --ink: #e9f08c; --line: #5f84ff; }
+.sec { position: absolute; inset: 0; } [data-hidden] { display: none !important; }
+.k-bgv { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#bg { background: #000; }
+#grain { position: absolute; inset: -40px; background: url(assets/grain.png); opacity: 0.07; mix-blend-mode: overlay; pointer-events: none; }
+.nodes { position: absolute; inset: 0; overflow: hidden; background: #000; }
+#nbig { position: absolute; inset: 0; background: var(--ink); display: grid; place-content: center; text-align: center; color: var(--mark); font: 700 440px/1.05 ui-monospace, Menlo, monospace; letter-spacing: -0.02em; transform-origin: 50% 50%; } #nbig b { display: block; font-weight: 700; } #nbig i { display: block; font-style: normal; font-size: 0.72em; }
+#nsvg { position: absolute; inset: 0; width: 100%; height: 100%; transform-origin: 50% 50%; }
+.nb { fill: var(--mark); } .nr { fill: var(--line); } .nl { fill: none; stroke: var(--line); stroke-width: 2; opacity: 0.8; }
+.nt { fill: #ffffffff; font: 600 16px/1 ui-monospace, Menlo, monospace; text-anchor: middle; letter-spacing: 0.06em; } .nc { fill: var(--mark); font: 700 44px/1 ui-monospace, Menlo, monospace; text-anchor: middle; } .nx { fill: #ffffffff; font: 600 14px/1 ui-monospace, Menlo, monospace; text-anchor: end; letter-spacing: 0.06em; } .ng { fill: #ffffffff; font: 600 20px/1 ui-monospace, Menlo, monospace; letter-spacing: 0.06em; }

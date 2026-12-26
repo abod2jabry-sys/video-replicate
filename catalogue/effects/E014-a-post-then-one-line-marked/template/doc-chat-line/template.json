@@ -1,0 +1,177 @@
+{
+  "id": "doc-chat-line",
+  "name": "Documentary: a post, then one line marked",
+  "format": 1,
+  "description": "A small post card sits on black with a slow push. Hard cut very close on the reply inside it: a pale card, the app name, a small status line, and the reply running off the right edge, where a green-yellow marker lands on its first words.",
+  "tags": [
+    {
+      "use": "documentary",
+      "situation": "What a product, a chatbot or a person actually wrote, with the telling words marked."
+    },
+    {
+      "use": "proof",
+      "situation": "what a product, a chatbot or a person actually wrote"
+    },
+    {
+      "use": "screen",
+      "situation": "a post, a chat reply, a review, a message"
+    },
+    {
+      "use": "paper desk",
+      "situation": "look family: ink on real paper, marker yellow or red accent"
+    },
+    {
+      "use": "16:9",
+      "situation": "YouTube and other landscape video"
+    }
+  ],
+  "placement": "full screen",
+  "category": "motion",
+  "by": "arizal",
+  "created": "2026-10-10",
+  "width": 1920,
+  "height": 1080,
+  "selfContained": false,
+  "duration": 4.2,
+  "madeBy": "apps/doc-edit/make_templates.py",
+  "sections": [
+    {
+      "id": "theme",
+      "label": "Theme",
+      "always": true,
+      "settings": [
+        {
+          "kind": "theme",
+          "defaults": {
+            "glow": "#c8f51e",
+            "edge": "#1b1c1f",
+            "pale": "#f1f1f3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "chat",
+      "label": "Post",
+      "from": 0,
+      "to": 4.2,
+      "settle": 3.6,
+      "settings": [
+        {
+          "kind": "string",
+          "id": "chatWho",
+          "label": "Who posted (small, first view)",
+          "default": "Posted by a user",
+          "maxLength": 40
+        },
+        {
+          "kind": "string",
+          "id": "chatSay",
+          "label": "Their comment (small, first view)",
+          "default": "It still calls itself by another name.",
+          "maxLength": 80
+        },
+        {
+          "kind": "string",
+          "id": "chatAsk",
+          "label": "The question asked",
+          "default": "What's your name?",
+          "maxLength": 40
+        },
+        {
+          "kind": "string",
+          "id": "chatApp",
+          "label": "App name",
+          "default": "Orbit AI",
+          "maxLength": 24
+        },
+        {
+          "kind": "string",
+          "id": "chatStatus",
+          "label": "Small status line",
+          "default": "Thought",
+          "maxLength": 20
+        },
+        {
+          "kind": "string",
+          "id": "chatLine",
+          "label": "The reply (mark the key words with [ ])",
+          "default": "[I'm Atlas,] an AI assistant made by another company.",
+          "maxLength": 110
+        },
+        {
+          "kind": "string",
+          "id": "chatLine2",
+          "label": "Second line of the reply",
+          "default": "What can I help you with today?",
+          "maxLength": 70
+        },
+        {
+          "kind": "string",
+          "id": "chatFoot",
+          "label": "Footer (time, views)",
+          "default": "10:42 AM · 878.4K Views",
+          "maxLength": 40
+        },
+        {
+          "kind": "place",
+          "id": "chat"
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "label": "Sounds",
+      "always": true,
+      "settings": [
+        {
+          "kind": "sound",
+          "id": "sndClick",
+          "label": "Click",
+          "default": "../../../doc-chat-line/assets/sfx/dd-click"
+        },
+        {
+          "kind": "sound",
+          "id": "sndStroke",
+          "label": "Stroke",
+          "default": "../../../doc-chat-line/assets/sfx/dd-stroke"
+        },
+        {
+          "kind": "sound",
+          "id": "sndTick",
+          "label": "Tick",
+          "default": "../../../doc-chat-line/assets/sfx/dd-tick"
+        }
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "lane": "graphics",
+      "label": "Post",
+      "from": 0,
+      "to": 4.2,
+      "section": "chat"
+    }
+  ],
+  "cues": [
+    {
+      "role": "sndClick",
+      "at": 1.0,
+      "volume": 0.24,
+      "with": "chat"
+    },
+    {
+      "role": "sndStroke",
+      "at": 1.6,
+      "volume": 0.3,
+      "with": "chat"
+    },
+    {
+      "role": "sndTick",
+      "at": 1.93,
+      "volume": 0.2,
+      "with": "chat"
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "id": "doc-story-layers",
+  "name": "Documentary: layered story (year, place, people)",
+  "format": 1,
+  "description": "A short story told with cut-out pictures on layers, in one smooth run. A huge year fades in digit by digit over the sky, the building rises from below as the camera pulls back and the year shrinks away, and a person slides in to look at it. The sky turns red and a second person rises to block the way. The two stand face to face and a speech bubble pops. The whole scene pans away behind a blurred tree to a wide view of the place, where the person rises again, years later, easing back with the background. Smoke opens on a map of India dotted with small buildings, then a gold sign fills the frame and the camera pulls back to the hotel of today, the man steps in and the title wipes in. Every picture and every word can be swapped.",
+  "tags": [
+    {
+      "use": "documentary",
+      "situation": "An origin story with a year, a place and two people, when there is no footage."
+    },
+    {
+      "use": "story",
+      "situation": "a past event with a year, a place and two people"
+    },
+    {
+      "use": "layers",
+      "situation": "when there is no footage and the scene has to be drawn"
+    },
+    {
+      "use": "layered story",
+      "situation": "look family: painted cut-out pictures on moving layers, bloom"
+    },
+    {
+      "use": "16:9",
+      "situation": "YouTube and other landscape video"
+    }
+  ],
+  "placement": "full screen",
+  "category": "full",
+  "by": "arizal",
+  "created": "2026-10-10",
+  "width": 1920,
+  "height": 1080,
+  "selfContained": false,
+  "duration": 14.3,
+  "madeBy": "apps/doc-edit/make_templates.py",
+  "sections": [
+    {
+      "id": "theme",
+      "label": "Theme",
+      "always": true,
+      "settings": [
+        {
+          "kind": "theme",
+          "defaults": {
+            "glow": "#8ed3cd",
+            "edge": "#e0322f",
+            "pale": "#ffffff"
+          }
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "label": "Story",
+      "from": 0,
+      "to": 14.3,
+      "settle": 13.8,
+      "settings": [
+        {
+          "kind": "string",
+          "id": "stYear",
+          "label": "Year",
+          "default": "1922",
+          "maxLength": 8
+        },
+        {
+          "kind": "string",
+          "id": "stSign",
+          "label": "Words on the building's sign",
+          "default": "CECIL HOTEL",
+          "maxLength": 22
+        },
+        {
+          "kind": "string",
+          "id": "stSay",
+          "label": "Speech bubble, big word",
+          "default": "STOP!",
+          "maxLength": 12
+        },
+        {
+          "kind": "string",
+          "id": "stSay2",
+          "label": "Speech bubble, small line",
+          "default": "DON'T COME HERE",
+          "maxLength": 26
+        },
+        {
+          "kind": "string",
+          "id": "stBrand",
+          "label": "Name on the gold sign",
+          "default": "Oberoi",
+          "maxLength": 16
+        },
+        {
+          "kind": "string",
+          "id": "stTitle",
+          "label": "Title at the end",
+          "default": "THE OBEROI STORY",
+          "maxLength": 30
+        },
+        {
+          "kind": "image",
+          "id": "stGrand",
+          "label": "The place today",
+          "default": "assets/s1-grand.jpg"
+        },
+        {
+          "kind": "image",
+          "id": "stSuit",
+          "label": "Person at the very end (cut-out)",
+          "default": "assets/s1-suit.png"
+        },
+        {
+          "kind": "image",
+          "id": "stSky",
+          "label": "Sky",
+          "default": "assets/s1-sky.jpg"
+        },
+        {
+          "kind": "image",
+          "id": "stHotel",
+          "label": "Building (cut-out)",
+          "default": "assets/s1-hotel.png"
+        },
+        {
+          "kind": "image",
+          "id": "stManBack",
+          "label": "Person from behind (cut-out)",
+          "default": "assets/s1-manback.png"
+        },
+        {
+          "kind": "image",
+          "id": "stGuard",
+          "label": "Second person, front (cut-out)",
+          "default": "assets/s1-guard.png"
+        },
+        {
+          "kind": "image",
+          "id": "stStreet",
+          "label": "Second place",
+          "default": "assets/s1-street.jpg"
+        },
+        {
+          "kind": "image",
+          "id": "stManFront",
+          "label": "Person from the front (cut-out)",
+          "default": "assets/s1-manfront.png"
+        },
+        {
+          "kind": "image",
+          "id": "stGuardBack",
+          "label": "Second person from behind (cut-out)",
+          "default": "assets/s1-guardback.png"
+        },
+        {
+          "kind": "image",
+          "id": "stTree",
+          "label": "Tree that sweeps across (cut-out)",
+          "default": "assets/s1-tree.png"
+        },
+        {
+          "kind": "image",
+          "id": "stWide",
+          "label": "Wide view of the place",
+          "default": "assets/s1-wide.jpg"
+        },
+        {
+          "kind": "image",
+          "id": "stOwner",
+          "label": "Person at the end (cut-out)",
+          "default": "assets/s1-owner.png"
+        },
+        {
+          "kind": "place",
+          "id": "story"
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "label": "Sounds",
+      "always": true,
+      "settings": [
+        {
+          "kind": "sound",
+          "id": "sndBoom",
+          "label": "Boom",
+          "default": "../../../doc-story-layers/assets/sfx/dd-boom"
+        },
+        {
+          "kind": "sound",
+          "id": "sndSwipe",
+          "label": "Swipe",
+          "default": "../../../doc-story-layers/assets/sfx/dd-swipe"
+        },
+        {
+          "kind": "sound",
+          "id": "sndTick",
+          "label": "Tick",
+          "default": "../../../doc-story-layers/assets/sfx/dd-tick"
+        },
+        {
+          "kind": "sound",
+          "id": "sndWhoosh",
+          "label": "Whoosh",
+          "default": "../../../doc-story-layers/assets/sfx/dd-whoosh"
+        }
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "lane": "graphics",
+      "label": "Story",
+      "from": 0,
+      "to": 14.3,
+      "section": "story"
+    }
+  ],
+  "cues": [
+    {
+      "role": "sndWhoosh",
+      "at": 10.4,
+      "volume": 0.14,
+      "with": "story"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 12.42,
+      "volume": 0.15,
+      "with": "story"
+    },
+    {
+      "role": "sndSwipe",
+      "at": 12.95,
+      "volume": 0.09,
+      "with": "story"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 0.2,
+      "volume": 0.13,
+      "with": "story"
+    },
+    {
+      "role": "sndSwipe",
+      "at": 0.78,
+      "volume": 0.09,
+      "with": "story"
+    },
+    {
+      "role": "sndBoom",
+      "at": 3.67,
+      "volume": 0.1,
+      "with": "story"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 4.24,
+      "volume": 0.11,
+      "with": "story"
+    },
+    {
+      "role": "sndTick",
+      "at": 5.9,
+      "volume": 0.12,
+      "with": "story"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 6.84,
+      "volume": 0.15,
+      "with": "story"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 8.84,
+      "volume": 0.11,
+      "with": "story"
+    }
+  ]
+}

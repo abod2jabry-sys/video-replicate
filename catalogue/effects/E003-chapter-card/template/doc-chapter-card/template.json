@@ -1,0 +1,138 @@
+{
+  "id": "doc-chapter-card",
+  "name": "Documentary: chapter card",
+  "format": 1,
+  "description": "A small numbered chapter title on black: the number, a thin line that draws itself, the title wiping in, then a short note. Quiet on purpose, so the film can breathe before the next part.",
+  "tags": [
+    {
+      "use": "documentary",
+      "situation": "The start of a chapter."
+    },
+    {
+      "use": "structure",
+      "situation": "numbered parts of a long video"
+    },
+    {
+      "use": "dark archive",
+      "situation": "look family: thin light type and lines on black, cold blue accent"
+    },
+    {
+      "use": "16:9",
+      "situation": "YouTube and other landscape video"
+    }
+  ],
+  "placement": "full screen",
+  "category": "text",
+  "by": "arizal",
+  "created": "2026-10-10",
+  "width": 1920,
+  "height": 1080,
+  "selfContained": false,
+  "duration": 3.5,
+  "madeBy": "apps/doc-edit/make_templates.py",
+  "sections": [
+    {
+      "id": "theme",
+      "label": "Theme",
+      "always": true,
+      "settings": [
+        {
+          "kind": "theme",
+          "defaults": {
+            "glow": "#2b55ff",
+            "edge": "#5f84ff",
+            "pale": "#ffffff"
+          }
+        }
+      ]
+    },
+    {
+      "id": "chapter",
+      "label": "Chapter",
+      "from": 0,
+      "to": 3.5,
+      "settle": 1.8,
+      "settings": [
+        {
+          "kind": "string",
+          "id": "chapNo",
+          "label": "Number",
+          "default": "02",
+          "maxLength": 6
+        },
+        {
+          "kind": "string",
+          "id": "chapTitle",
+          "label": "Title",
+          "default": "The money loop",
+          "maxLength": 40
+        },
+        {
+          "kind": "string",
+          "id": "chapNote",
+          "label": "Small note under it",
+          "default": "Who is paying whom",
+          "maxLength": 60
+        },
+        {
+          "kind": "place",
+          "id": "chapter"
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "label": "Sounds",
+      "always": true,
+      "settings": [
+        {
+          "kind": "sound",
+          "id": "sndBoom",
+          "label": "Boom",
+          "default": "../../../doc-chapter-card/assets/sfx/dd-boom"
+        },
+        {
+          "kind": "sound",
+          "id": "sndSwipe",
+          "label": "Swipe",
+          "default": "../../../doc-chapter-card/assets/sfx/dd-swipe"
+        },
+        {
+          "kind": "sound",
+          "id": "sndTick",
+          "label": "Tick",
+          "default": "../../../doc-chapter-card/assets/sfx/dd-tick"
+        }
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "lane": "graphics",
+      "label": "Chapter",
+      "from": 0,
+      "to": 3.5,
+      "section": "chapter"
+    }
+  ],
+  "cues": [
+    {
+      "role": "sndTick",
+      "at": 0.2,
+      "volume": 0.36,
+      "with": "chapter"
+    },
+    {
+      "role": "sndSwipe",
+      "at": 0.45,
+      "volume": 0.26,
+      "with": "chapter"
+    },
+    {
+      "role": "sndBoom",
+      "at": 0.5,
+      "volume": 0.22,
+      "with": "chapter"
+    }
+  ]
+}

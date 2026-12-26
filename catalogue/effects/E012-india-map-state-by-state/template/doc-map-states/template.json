@@ -1,0 +1,505 @@
+{
+  "id": "doc-map-states",
+  "name": "Documentary: India map, state by state",
+  "format": 1,
+  "description": "Clouds part on a dark relief map. India is lit green and a glowing white outline draws itself around it, under a red badge and a glowing title. Then, for each state: the camera pulls back to the whole country, the state flickers on in its own colour, the camera pushes in with a slight tilt, and an icon badge rises out of the state. Every state stays lit, and it ends on the whole country with a closing line. Write the stops as State:Word:Icon:Colour, separated by |.",
+  "tags": [
+    {
+      "use": "documentary",
+      "situation": "A ranking or a tour across Indian states: top ten, who makes what, where something happened."
+    },
+    {
+      "use": "data",
+      "situation": "one fact per state, up to about twelve states"
+    },
+    {
+      "use": "map",
+      "situation": "look family: dark relief map, bright state colours, glow"
+    },
+    {
+      "use": "16:9",
+      "situation": "YouTube and other landscape video"
+    }
+  ],
+  "placement": "full screen",
+  "category": "full",
+  "by": "arizal",
+  "created": "2026-10-10",
+  "width": 1920,
+  "height": 1080,
+  "selfContained": false,
+  "duration": 34.0,
+  "madeBy": "apps/doc-edit/make_templates.py",
+  "sections": [
+    {
+      "id": "theme",
+      "label": "Theme",
+      "always": true,
+      "settings": [
+        {
+          "kind": "theme",
+          "defaults": {
+            "glow": "#ffd21f",
+            "edge": "#ffffff",
+            "pale": "#ffffff"
+          }
+        }
+      ]
+    },
+    {
+      "id": "map",
+      "label": "Map",
+      "from": 0,
+      "to": 34.0,
+      "settle": 33.0,
+      "settings": [
+        {
+          "kind": "string",
+          "id": "mapTitle",
+          "label": "Title at the start",
+          "default": "KNOWN FOR",
+          "maxLength": 28
+        },
+        {
+          "kind": "string",
+          "id": "mapIcon",
+          "label": "Icon above the title (icon name)",
+          "default": "Wheat",
+          "maxLength": 24
+        },
+        {
+          "kind": "string",
+          "id": "mapStops",
+          "label": "Stops: State:Word:Icon:Colour, separated by |",
+          "default": "Madhya Pradesh:Soybean:Bean:#ffc21a|Jharkhand:Coal:Pickaxe:#ff7a1a|Kerala:Spices:Flame:#9cff3a|Punjab:Wheat:Wheat:#ff6ad5|Karnataka:Coffee:Coffee:#5fd4ff|Gujarat:Cotton:Shirt:#7dffc0|Assam:Tea:Leaf:#ff5fa2|Uttar Pradesh:Sugarcane:Candy:#b98cff|West Bengal:Rice:Sprout:#f4ff3a|Rajasthan:Solar power:Sun:#7f8cff",
+          "maxLength": 700
+        },
+        {
+          "kind": "string",
+          "id": "mapEnd",
+          "label": "Line at the end",
+          "default": "WHICH ONE IS YOURS ?",
+          "maxLength": 40
+        },
+        {
+          "kind": "place",
+          "id": "map"
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "label": "Sounds",
+      "always": true,
+      "settings": [
+        {
+          "kind": "sound",
+          "id": "sndBoom",
+          "label": "Boom",
+          "default": "../../../doc-map-states/assets/sfx/dd-boom"
+        },
+        {
+          "kind": "sound",
+          "id": "sndClick",
+          "label": "Click",
+          "default": "../../../doc-map-states/assets/sfx/dd-click"
+        },
+        {
+          "kind": "sound",
+          "id": "sndImpact",
+          "label": "Impact",
+          "default": "../../../doc-map-states/assets/sfx/dd-impact"
+        },
+        {
+          "kind": "sound",
+          "id": "sndRoll",
+          "label": "Roll",
+          "default": "../../../doc-map-states/assets/sfx/dd-roll"
+        },
+        {
+          "kind": "sound",
+          "id": "sndStatic",
+          "label": "Static",
+          "default": "../../../doc-map-states/assets/sfx/dd-static"
+        },
+        {
+          "kind": "sound",
+          "id": "sndSwipe",
+          "label": "Swipe",
+          "default": "../../../doc-map-states/assets/sfx/dd-swipe"
+        },
+        {
+          "kind": "sound",
+          "id": "sndTick",
+          "label": "Tick",
+          "default": "../../../doc-map-states/assets/sfx/dd-tick"
+        },
+        {
+          "kind": "sound",
+          "id": "sndWhoosh",
+          "label": "Whoosh",
+          "default": "../../../doc-map-states/assets/sfx/dd-whoosh"
+        }
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "lane": "graphics",
+      "label": "Map",
+      "from": 0,
+      "to": 34.0,
+      "section": "map"
+    }
+  ],
+  "cues": [
+    {
+      "role": "sndWhoosh",
+      "at": 0.3,
+      "volume": 0.3,
+      "with": "map"
+    },
+    {
+      "role": "sndSwipe",
+      "at": 0.9,
+      "volume": 0.2,
+      "with": "map"
+    },
+    {
+      "role": "sndBoom",
+      "at": 1.25,
+      "volume": 0.3,
+      "with": "map"
+    },
+    {
+      "role": "sndImpact",
+      "at": 1.72,
+      "volume": 0.3,
+      "with": "map"
+    },
+    {
+      "role": "sndRoll",
+      "at": 2.2,
+      "volume": 0.14,
+      "with": "map"
+    },
+    {
+      "role": "sndSwipe",
+      "at": 4.22,
+      "volume": 0.22,
+      "with": "map"
+    },
+    {
+      "role": "sndStatic",
+      "at": 4.52,
+      "volume": 0.2,
+      "with": "map"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 5.1,
+      "volume": 0.3,
+      "with": "map"
+    },
+    {
+      "role": "sndClick",
+      "at": 5.78,
+      "volume": 0.42,
+      "with": "map"
+    },
+    {
+      "role": "sndTick",
+      "at": 5.79,
+      "volume": 0.3,
+      "with": "map"
+    },
+    {
+      "role": "sndSwipe",
+      "at": 6.86,
+      "volume": 0.22,
+      "with": "map"
+    },
+    {
+      "role": "sndStatic",
+      "at": 7.16,
+      "volume": 0.2,
+      "with": "map"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 7.74,
+      "volume": 0.24,
+      "with": "map"
+    },
+    {
+      "role": "sndClick",
+      "at": 8.42,
+      "volume": 0.42,
+      "with": "map"
+    },
+    {
+      "role": "sndTick",
+      "at": 8.43,
+      "volume": 0.3,
+      "with": "map"
+    },
+    {
+      "role": "sndSwipe",
+      "at": 9.5,
+      "volume": 0.22,
+      "with": "map"
+    },
+    {
+      "role": "sndStatic",
+      "at": 9.8,
+      "volume": 0.2,
+      "with": "map"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 10.38,
+      "volume": 0.3,
+      "with": "map"
+    },
+    {
+      "role": "sndClick",
+      "at": 11.06,
+      "volume": 0.42,
+      "with": "map"
+    },
+    {
+      "role": "sndTick",
+      "at": 11.07,
+      "volume": 0.3,
+      "with": "map"
+    },
+    {
+      "role": "sndSwipe",
+      "at": 12.14,
+      "volume": 0.22,
+      "with": "map"
+    },
+    {
+      "role": "sndStatic",
+      "at": 12.44,
+      "volume": 0.2,
+      "with": "map"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 13.02,
+      "volume": 0.24,
+      "with": "map"
+    },
+    {
+      "role": "sndClick",
+      "at": 13.7,
+      "volume": 0.42,
+      "with": "map"
+    },
+    {
+      "role": "sndTick",
+      "at": 13.71,
+      "volume": 0.3,
+      "with": "map"
+    },
+    {
+      "role": "sndSwipe",
+      "at": 14.78,
+      "volume": 0.22,
+      "with": "map"
+    },
+    {
+      "role": "sndStatic",
+      "at": 15.08,
+      "volume": 0.2,
+      "with": "map"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 15.66,
+      "volume": 0.3,
+      "with": "map"
+    },
+    {
+      "role": "sndClick",
+      "at": 16.34,
+      "volume": 0.42,
+      "with": "map"
+    },
+    {
+      "role": "sndTick",
+      "at": 16.35,
+      "volume": 0.3,
+      "with": "map"
+    },
+    {
+      "role": "sndSwipe",
+      "at": 17.42,
+      "volume": 0.22,
+      "with": "map"
+    },
+    {
+      "role": "sndStatic",
+      "at": 17.72,
+      "volume": 0.2,
+      "with": "map"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 18.3,
+      "volume": 0.24,
+      "with": "map"
+    },
+    {
+      "role": "sndClick",
+      "at": 18.98,
+      "volume": 0.42,
+      "with": "map"
+    },
+    {
+      "role": "sndTick",
+      "at": 18.99,
+      "volume": 0.3,
+      "with": "map"
+    },
+    {
+      "role": "sndSwipe",
+      "at": 20.06,
+      "volume": 0.22,
+      "with": "map"
+    },
+    {
+      "role": "sndStatic",
+      "at": 20.36,
+      "volume": 0.2,
+      "with": "map"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 20.94,
+      "volume": 0.3,
+      "with": "map"
+    },
+    {
+      "role": "sndClick",
+      "at": 21.62,
+      "volume": 0.42,
+      "with": "map"
+    },
+    {
+      "role": "sndTick",
+      "at": 21.63,
+      "volume": 0.3,
+      "with": "map"
+    },
+    {
+      "role": "sndSwipe",
+      "at": 22.7,
+      "volume": 0.22,
+      "with": "map"
+    },
+    {
+      "role": "sndStatic",
+      "at": 23.0,
+      "volume": 0.2,
+      "with": "map"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 23.58,
+      "volume": 0.24,
+      "with": "map"
+    },
+    {
+      "role": "sndClick",
+      "at": 24.26,
+      "volume": 0.42,
+      "with": "map"
+    },
+    {
+      "role": "sndTick",
+      "at": 24.27,
+      "volume": 0.3,
+      "with": "map"
+    },
+    {
+      "role": "sndSwipe",
+      "at": 25.34,
+      "volume": 0.22,
+      "with": "map"
+    },
+    {
+      "role": "sndStatic",
+      "at": 25.64,
+      "volume": 0.2,
+      "with": "map"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 26.22,
+      "volume": 0.3,
+      "with": "map"
+    },
+    {
+      "role": "sndClick",
+      "at": 26.9,
+      "volume": 0.42,
+      "with": "map"
+    },
+    {
+      "role": "sndTick",
+      "at": 26.91,
+      "volume": 0.3,
+      "with": "map"
+    },
+    {
+      "role": "sndSwipe",
+      "at": 27.98,
+      "volume": 0.22,
+      "with": "map"
+    },
+    {
+      "role": "sndStatic",
+      "at": 28.28,
+      "volume": 0.2,
+      "with": "map"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 28.86,
+      "volume": 0.24,
+      "with": "map"
+    },
+    {
+      "role": "sndClick",
+      "at": 29.54,
+      "volume": 0.42,
+      "with": "map"
+    },
+    {
+      "role": "sndTick",
+      "at": 29.55,
+      "volume": 0.3,
+      "with": "map"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 30.6,
+      "volume": 0.32,
+      "with": "map"
+    },
+    {
+      "role": "sndImpact",
+      "at": 31.8,
+      "volume": 0.34,
+      "with": "map"
+    },
+    {
+      "role": "sndBoom",
+      "at": 31.8,
+      "volume": 0.26,
+      "with": "map"
+    }
+  ]
+}

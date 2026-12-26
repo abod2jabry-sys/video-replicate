@@ -1,0 +1,228 @@
+{
+  "id": "doc-cube-compare",
+  "name": "Documentary: two cubes, one sinks",
+  "format": 1,
+  "description": "Two glowing cubes on black, blue on the left and red on the right, each under a small spaced label, with a row of icons floating above and a mark of three signs on its face. The red cube sinks and its signs drop to two, then one; the icons follow it down. Then the blue one sinks a little. In the second half both cubes stand level again, a white tile lands on each, and the red one's tile lifts and becomes nine.",
+  "tags": [
+    {
+      "use": "documentary",
+      "situation": "Two sides compared: cost falling on one, then output multiplying on it."
+    },
+    {
+      "use": "compare",
+      "situation": "two countries, two companies, two sides: who pays more, who has more"
+    },
+    {
+      "use": "idea",
+      "situation": "cost falling on one side, then output multiplying on it"
+    },
+    {
+      "use": "dark archive",
+      "situation": "look family: thin light type and lines on black, cold blue accent"
+    },
+    {
+      "use": "16:9",
+      "situation": "YouTube and other landscape video"
+    }
+  ],
+  "placement": "full screen",
+  "category": "motion",
+  "by": "arizal",
+  "created": "2026-10-10",
+  "width": 1920,
+  "height": 1080,
+  "selfContained": false,
+  "duration": 14.5,
+  "madeBy": "apps/doc-edit/make_templates.py",
+  "sections": [
+    {
+      "id": "theme",
+      "label": "Theme",
+      "always": true,
+      "settings": [
+        {
+          "kind": "theme",
+          "defaults": {
+            "glow": "#1f3fff",
+            "edge": "#e0222b",
+            "pale": "#ffffff"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cubes",
+      "label": "Cubes",
+      "from": 0,
+      "to": 14.5,
+      "settle": 13.9,
+      "settings": [
+        {
+          "kind": "string",
+          "id": "cubeLeft",
+          "label": "Left label",
+          "default": "U.S.A",
+          "maxLength": 16
+        },
+        {
+          "kind": "string",
+          "id": "cubeRight",
+          "label": "Right label",
+          "default": "CHINA",
+          "maxLength": 16
+        },
+        {
+          "kind": "string",
+          "id": "cubeIconsL",
+          "label": "Icons above the left cube (icon names, separated by |)",
+          "default": "Sparkles|Sun|Star",
+          "maxLength": 60
+        },
+        {
+          "kind": "string",
+          "id": "cubeIconsR",
+          "label": "Icons above the right cube",
+          "default": "Zap|Cpu|Atom|Bot",
+          "maxLength": 60
+        },
+        {
+          "kind": "string",
+          "id": "cubeSign",
+          "label": "The sign on the cubes",
+          "default": "$",
+          "maxLength": 3
+        },
+        {
+          "kind": "place",
+          "id": "cubes"
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "label": "Sounds",
+      "always": true,
+      "settings": [
+        {
+          "kind": "sound",
+          "id": "sndBoom",
+          "label": "Boom",
+          "default": "../../../doc-cube-compare/assets/sfx/dd-boom"
+        },
+        {
+          "kind": "sound",
+          "id": "sndClick",
+          "label": "Click",
+          "default": "../../../doc-cube-compare/assets/sfx/dd-click"
+        },
+        {
+          "kind": "sound",
+          "id": "sndImpact",
+          "label": "Impact",
+          "default": "../../../doc-cube-compare/assets/sfx/dd-impact"
+        },
+        {
+          "kind": "sound",
+          "id": "sndTick",
+          "label": "Tick",
+          "default": "../../../doc-cube-compare/assets/sfx/dd-tick"
+        },
+        {
+          "kind": "sound",
+          "id": "sndWhoosh",
+          "label": "Whoosh",
+          "default": "../../../doc-cube-compare/assets/sfx/dd-whoosh"
+        }
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "lane": "graphics",
+      "label": "Cubes",
+      "from": 0,
+      "to": 14.5,
+      "section": "cubes"
+    }
+  ],
+  "cues": [
+    {
+      "role": "sndBoom",
+      "at": 0.1,
+      "volume": 0.2,
+      "with": "cubes"
+    },
+    {
+      "role": "sndTick",
+      "at": 0.64,
+      "volume": 0.3,
+      "with": "cubes"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 1.72,
+      "volume": 0.24,
+      "with": "cubes"
+    },
+    {
+      "role": "sndTick",
+      "at": 1.86,
+      "volume": 0.24,
+      "with": "cubes"
+    },
+    {
+      "role": "sndTick",
+      "at": 3.98,
+      "volume": 0.22,
+      "with": "cubes"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 5.64,
+      "volume": 0.2,
+      "with": "cubes"
+    },
+    {
+      "role": "sndTick",
+      "at": 5.89,
+      "volume": 0.24,
+      "with": "cubes"
+    },
+    {
+      "role": "sndClick",
+      "at": 8.29,
+      "volume": 0.3,
+      "with": "cubes"
+    },
+    {
+      "role": "sndTick",
+      "at": 9.21,
+      "volume": 0.24,
+      "with": "cubes"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 10.51,
+      "volume": 0.26,
+      "with": "cubes"
+    },
+    {
+      "role": "sndImpact",
+      "at": 10.9,
+      "volume": 0.26,
+      "with": "cubes"
+    },
+    {
+      "role": "sndTick",
+      "at": 12.46,
+      "volume": 0.22,
+      "with": "cubes"
+    },
+    {
+      "role": "sndImpact",
+      "at": 13.21,
+      "volume": 0.3,
+      "with": "cubes"
+    }
+  ]
+}

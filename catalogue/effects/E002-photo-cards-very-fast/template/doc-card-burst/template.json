@@ -1,0 +1,194 @@
+{
+  "id": "doc-card-burst",
+  "name": "Documentary: photo cards, very fast",
+  "format": 1,
+  "description": "Five photos, one after the other, each a rounded card with a thin light edge on black, each held for a fraction of a second with a hard cut between them and a tiny push inside each. It says: all of these, everyone, everywhere. Put in your own pictures.",
+  "tags": [
+    {
+      "use": "documentary",
+      "situation": "A list of people, companies or places named in one breath."
+    },
+    {
+      "use": "burst",
+      "situation": "a list of people, companies, places or products named in one breath"
+    },
+    {
+      "use": "footage",
+      "situation": "five stills where no clip exists"
+    },
+    {
+      "use": "dark archive",
+      "situation": "look family: thin light type and lines on black, cold blue accent"
+    },
+    {
+      "use": "16:9",
+      "situation": "YouTube and other landscape video"
+    }
+  ],
+  "placement": "full screen",
+  "category": "motion",
+  "by": "arizal",
+  "created": "2026-10-10",
+  "width": 1920,
+  "height": 1080,
+  "selfContained": false,
+  "duration": 3.0,
+  "madeBy": "apps/doc-edit/make_templates.py",
+  "sections": [
+    {
+      "id": "theme",
+      "label": "Theme",
+      "always": true,
+      "settings": [
+        {
+          "kind": "theme",
+          "defaults": {
+            "glow": "#ffffff",
+            "edge": "#ffffff",
+            "pale": "#ffffff"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cards",
+      "label": "Cards",
+      "from": 0,
+      "to": 3.0,
+      "settle": 2.6,
+      "settings": [
+        {
+          "kind": "image",
+          "id": "card1",
+          "label": "Picture 1",
+          "default": "assets/s1-street.jpg"
+        },
+        {
+          "kind": "image",
+          "id": "card2",
+          "label": "Picture 2",
+          "default": "assets/s2-library.jpg"
+        },
+        {
+          "kind": "image",
+          "id": "card3",
+          "label": "Picture 3",
+          "default": "assets/s1-wide.jpg"
+        },
+        {
+          "kind": "image",
+          "id": "card4",
+          "label": "Picture 4",
+          "default": "assets/s2-sunset.jpg"
+        },
+        {
+          "kind": "image",
+          "id": "card5",
+          "label": "Picture 5",
+          "default": "assets/s1-grand.jpg"
+        },
+        {
+          "kind": "string",
+          "id": "cardHold",
+          "label": "Seconds each card stays",
+          "default": "0.2",
+          "maxLength": 5
+        },
+        {
+          "kind": "place",
+          "id": "cards"
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "label": "Sounds",
+      "always": true,
+      "settings": [
+        {
+          "kind": "sound",
+          "id": "sndClick",
+          "label": "Click",
+          "default": "../../../doc-card-burst/assets/sfx/dd-click"
+        },
+        {
+          "kind": "sound",
+          "id": "sndShutter",
+          "label": "Shutter",
+          "default": "../../../doc-card-burst/assets/sfx/dd-shutter"
+        }
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "lane": "graphics",
+      "label": "Cards",
+      "from": 0,
+      "to": 3.0,
+      "section": "cards"
+    }
+  ],
+  "cues": [
+    {
+      "role": "sndShutter",
+      "at": 0.0,
+      "volume": 0.3,
+      "with": "cards"
+    },
+    {
+      "role": "sndClick",
+      "at": 0.0,
+      "volume": 0.26,
+      "with": "cards"
+    },
+    {
+      "role": "sndShutter",
+      "at": 0.2,
+      "volume": 0.26,
+      "with": "cards"
+    },
+    {
+      "role": "sndClick",
+      "at": 0.205,
+      "volume": 0.3,
+      "with": "cards"
+    },
+    {
+      "role": "sndShutter",
+      "at": 0.4,
+      "volume": 0.3,
+      "with": "cards"
+    },
+    {
+      "role": "sndClick",
+      "at": 0.405,
+      "volume": 0.26,
+      "with": "cards"
+    },
+    {
+      "role": "sndShutter",
+      "at": 0.6,
+      "volume": 0.26,
+      "with": "cards"
+    },
+    {
+      "role": "sndClick",
+      "at": 0.605,
+      "volume": 0.3,
+      "with": "cards"
+    },
+    {
+      "role": "sndShutter",
+      "at": 0.8,
+      "volume": 0.32,
+      "with": "cards"
+    },
+    {
+      "role": "sndClick",
+      "at": 0.805,
+      "volume": 0.28,
+      "with": "cards"
+    }
+  ]
+}

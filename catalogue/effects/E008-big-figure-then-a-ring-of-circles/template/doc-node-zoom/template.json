@@ -1,0 +1,223 @@
+{
+  "id": "doc-node-zoom",
+  "name": "Documentary: big figure, then a ring of circles",
+  "format": 1,
+  "description": "A name and a figure fill a white frame in blue monospace type, soft at first and sharpening. Cut: it was the centre of a white circle on black. The camera eases back while blue circles pop onto its rim one after the other, small ones with labels outside on the left, then three large circles slide in at the corners, thin red lines run from the centre to each, and a red circle arrives from the right.",
+  "tags": [
+    {
+      "use": "documentary",
+      "situation": "Who depends on one company, person or country; then the rival appears."
+    },
+    {
+      "use": "data",
+      "situation": "who depends on one company, one person or one country"
+    },
+    {
+      "use": "idea",
+      "situation": "a centre and everything that hangs on it; then the rival"
+    },
+    {
+      "use": "dark archive",
+      "situation": "look family: thin light type and lines on black, cold blue accent"
+    },
+    {
+      "use": "16:9",
+      "situation": "YouTube and other landscape video"
+    }
+  ],
+  "placement": "full screen",
+  "category": "motion",
+  "by": "arizal",
+  "created": "2026-10-10",
+  "width": 1920,
+  "height": 1080,
+  "selfContained": false,
+  "duration": 8.0,
+  "madeBy": "apps/doc-edit/make_templates.py",
+  "sections": [
+    {
+      "id": "theme",
+      "label": "Theme",
+      "always": true,
+      "settings": [
+        {
+          "kind": "theme",
+          "defaults": {
+            "glow": "#1f3fff",
+            "edge": "#e0222b",
+            "pale": "#ffffff"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nodes",
+      "label": "Circles",
+      "from": 0,
+      "to": 8.0,
+      "settle": 7.4,
+      "settings": [
+        {
+          "kind": "string",
+          "id": "nodeName",
+          "label": "Name at the centre",
+          "default": "NVIDIA",
+          "maxLength": 16
+        },
+        {
+          "kind": "string",
+          "id": "nodeValue",
+          "label": "Figure under it",
+          "default": "$5T",
+          "maxLength": 10
+        },
+        {
+          "kind": "string",
+          "id": "nodeRing",
+          "label": "Circles on the rim (separated by |)",
+          "default": "ORACLE|OPEN AI|ANTHROPIC|XAI|INTEL|AMD",
+          "maxLength": 120
+        },
+        {
+          "kind": "string",
+          "id": "nodeSmall",
+          "label": "Small ones with labels outside (separated by |)",
+          "default": "NEBIUS|FIGURE AI|COREWEAVE|NSCALE|MISTRAL",
+          "maxLength": 120
+        },
+        {
+          "kind": "string",
+          "id": "nodeBig",
+          "label": "Three large circles (separated by |)",
+          "default": "MICROSOFT|GOOGLE|AMAZON",
+          "maxLength": 60
+        },
+        {
+          "kind": "string",
+          "id": "nodeRival",
+          "label": "Red circle at the end",
+          "default": "HUAWEI",
+          "maxLength": 16
+        },
+        {
+          "kind": "place",
+          "id": "nodes"
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "label": "Sounds",
+      "always": true,
+      "settings": [
+        {
+          "kind": "sound",
+          "id": "sndClick",
+          "label": "Click",
+          "default": "../../../doc-node-zoom/assets/sfx/dd-click"
+        },
+        {
+          "kind": "sound",
+          "id": "sndImpact",
+          "label": "Impact",
+          "default": "../../../doc-node-zoom/assets/sfx/dd-impact"
+        },
+        {
+          "kind": "sound",
+          "id": "sndShutter",
+          "label": "Shutter",
+          "default": "../../../doc-node-zoom/assets/sfx/dd-shutter"
+        },
+        {
+          "kind": "sound",
+          "id": "sndStroke",
+          "label": "Stroke",
+          "default": "../../../doc-node-zoom/assets/sfx/dd-stroke"
+        },
+        {
+          "kind": "sound",
+          "id": "sndTick",
+          "label": "Tick",
+          "default": "../../../doc-node-zoom/assets/sfx/dd-tick"
+        },
+        {
+          "kind": "sound",
+          "id": "sndWhoosh",
+          "label": "Whoosh",
+          "default": "../../../doc-node-zoom/assets/sfx/dd-whoosh"
+        }
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "lane": "graphics",
+      "label": "Circles",
+      "from": 0,
+      "to": 8.0,
+      "section": "nodes"
+    }
+  ],
+  "cues": [
+    {
+      "role": "sndClick",
+      "at": 0.6,
+      "volume": 0.28,
+      "with": "nodes"
+    },
+    {
+      "role": "sndShutter",
+      "at": 0.7,
+      "volume": 0.28,
+      "with": "nodes"
+    },
+    {
+      "role": "sndClick",
+      "at": 2.6,
+      "volume": 0.24,
+      "with": "nodes"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 3.34,
+      "volume": 0.3,
+      "with": "nodes"
+    },
+    {
+      "role": "sndTick",
+      "at": 3.6,
+      "volume": 0.24,
+      "with": "nodes"
+    },
+    {
+      "role": "sndTick",
+      "at": 4.16,
+      "volume": 0.24,
+      "with": "nodes"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 4.6,
+      "volume": 0.2,
+      "with": "nodes"
+    },
+    {
+      "role": "sndStroke",
+      "at": 5.53,
+      "volume": 0.22,
+      "with": "nodes"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 6.71,
+      "volume": 0.28,
+      "with": "nodes"
+    },
+    {
+      "role": "sndImpact",
+      "at": 6.9,
+      "volume": 0.3,
+      "with": "nodes"
+    }
+  ]
+}

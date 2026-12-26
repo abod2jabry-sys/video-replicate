@@ -1,0 +1,16 @@
+@font-face { font-family: Inter; src: url(assets/inter.woff2); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1920px; height: 1080px; background: #000; overflow: hidden; }
+#root { position: relative; width: 1920px; height: 1080px; overflow: hidden; color: #fff; font-family: Inter, sans-serif; font-weight: 700; --mark: #2b55ff; --ink: #e9f08c; --line: #5f84ff; }
+.sec { position: absolute; inset: 0; } [data-hidden] { display: none !important; }
+.k-bgv { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#bg { background: #000; }
+#grain { position: absolute; inset: -40px; background: url(assets/grain.png); opacity: 0.07; mix-blend-mode: overlay; pointer-events: none; }
+.plot { position: absolute; inset: 0; overflow: hidden; background: #000; }
+#grid { position: absolute; left: 250px; top: 130px; width: 1420px; height: 820px; transform-origin: 50% 50%; }
+.cell { position: absolute; display: grid; place-items: center; font: 600 15px/1 ui-monospace, Menlo, monospace; letter-spacing: 0.06em; color: #ffffffff; }
+.cell b { font-weight: 600; }
+.tile { position: absolute; display: grid; place-items: center; background: var(--mark); box-shadow: inset 0 0 0 2px #00000059; font: 700 15px/1 ui-monospace, Menlo, monospace; letter-spacing: 0.1em; color: #ffffffff; }
+#halo { position: absolute; border-radius: 4px; box-shadow: 0 0 34px 6px var(--line), 0 0 110px 20px var(--line); }
+#chart { position: absolute; inset: 0; width: 100%; height: 100%; transform-origin: 0 0; }
+.ax { font: 500 19px/1 ui-monospace, Menlo, monospace; fill: #b9b9c0; } #ch_t { fill: var(--ink); font: 600 40px/1 Georgia, "Times New Roman", serif; } .lab { fill: var(--ink); font: 500 26px/1 ui-monospace, Menlo, monospace; } #ch_line { stroke: var(--line); } #ch_band { fill: var(--mark); } .dot { fill: var(--ink); }

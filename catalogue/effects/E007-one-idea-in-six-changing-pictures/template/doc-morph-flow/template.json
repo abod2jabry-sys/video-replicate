@@ -1,0 +1,200 @@
+{
+  "id": "doc-morph-flow",
+  "name": "Documentary: one idea in six changing pictures",
+  "format": 1,
+  "description": "One continuous graphic on black that keeps changing. A dotted blue circle listens above a pill-shaped field where dots are typed in, white then blue then red. The dots become a small network of red and blue points joined by lines. The camera dives into one point: a big red dot with lines flying out, which turns blue. That becomes a wide moving grid of red and blue dots, the dots become rows of eyes, the eyes turn blue, and a page corner peels the whole thing away to twelve small calendars filling with red marks.",
+  "tags": [
+    {
+      "use": "documentary",
+      "situation": "How a system works step by step, as the one long graphic of a film."
+    },
+    {
+      "use": "idea",
+      "situation": "how a system works step by step: input, network, one unit, scale, watching, time"
+    },
+    {
+      "use": "showpiece",
+      "situation": "the one long graphic of a film that people remember"
+    },
+    {
+      "use": "dark archive",
+      "situation": "look family: thin light type and lines on black, cold blue accent"
+    },
+    {
+      "use": "16:9",
+      "situation": "YouTube and other landscape video"
+    }
+  ],
+  "placement": "full screen",
+  "category": "full",
+  "by": "arizal",
+  "created": "2026-10-10",
+  "width": 1920,
+  "height": 1080,
+  "selfContained": false,
+  "duration": 15.5,
+  "madeBy": "apps/doc-edit/make_templates.py",
+  "sections": [
+    {
+      "id": "theme",
+      "label": "Theme",
+      "always": true,
+      "settings": [
+        {
+          "kind": "theme",
+          "defaults": {
+            "glow": "#1f3fff",
+            "edge": "#e0222b",
+            "pale": "#ffffff"
+          }
+        }
+      ]
+    },
+    {
+      "id": "flow",
+      "label": "Flow",
+      "from": 0,
+      "to": 15.5,
+      "settle": 15.0,
+      "settings": [
+        {
+          "kind": "string",
+          "id": "flowMonths",
+          "label": "Month names (separated by spaces)",
+          "default": "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec",
+          "maxLength": 80
+        },
+        {
+          "kind": "place",
+          "id": "flow"
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "label": "Sounds",
+      "always": true,
+      "settings": [
+        {
+          "kind": "sound",
+          "id": "sndBoom",
+          "label": "Boom",
+          "default": "../../../doc-morph-flow/assets/sfx/dd-boom"
+        },
+        {
+          "kind": "sound",
+          "id": "sndClick",
+          "label": "Click",
+          "default": "../../../doc-morph-flow/assets/sfx/dd-click"
+        },
+        {
+          "kind": "sound",
+          "id": "sndPaper",
+          "label": "Paper",
+          "default": "../../../doc-morph-flow/assets/sfx/dd-paper"
+        },
+        {
+          "kind": "sound",
+          "id": "sndRoll",
+          "label": "Roll",
+          "default": "../../../doc-morph-flow/assets/sfx/dd-roll"
+        },
+        {
+          "kind": "sound",
+          "id": "sndTick",
+          "label": "Tick",
+          "default": "../../../doc-morph-flow/assets/sfx/dd-tick"
+        },
+        {
+          "kind": "sound",
+          "id": "sndTyping",
+          "label": "Typing",
+          "default": "../../../doc-morph-flow/assets/sfx/dd-typing"
+        },
+        {
+          "kind": "sound",
+          "id": "sndWhoosh",
+          "label": "Whoosh",
+          "default": "../../../doc-morph-flow/assets/sfx/dd-whoosh"
+        }
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "lane": "graphics",
+      "label": "Flow",
+      "from": 0,
+      "to": 15.5,
+      "section": "flow"
+    }
+  ],
+  "cues": [
+    {
+      "role": "sndBoom",
+      "at": 0.2,
+      "volume": 0.16,
+      "with": "flow"
+    },
+    {
+      "role": "sndTyping",
+      "at": 1.0,
+      "volume": 0.22,
+      "with": "flow"
+    },
+    {
+      "role": "sndTyping",
+      "at": 3.2,
+      "volume": 0.22,
+      "with": "flow"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 5.5,
+      "volume": 0.24,
+      "with": "flow"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 7.5,
+      "volume": 0.3,
+      "with": "flow"
+    },
+    {
+      "role": "sndTick",
+      "at": 8.5,
+      "volume": 0.3,
+      "with": "flow"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 9.0,
+      "volume": 0.24,
+      "with": "flow"
+    },
+    {
+      "role": "sndClick",
+      "at": 11.5,
+      "volume": 0.26,
+      "with": "flow"
+    },
+    {
+      "role": "sndTick",
+      "at": 12.5,
+      "volume": 0.26,
+      "with": "flow"
+    },
+    {
+      "role": "sndPaper",
+      "at": 13.0,
+      "volume": 0.36,
+      "with": "flow"
+    },
+    {
+      "role": "sndRoll",
+      "at": 13.9,
+      "volume": 0.14,
+      "with": "flow"
+    }
+  ]
+}

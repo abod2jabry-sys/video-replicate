@@ -1,0 +1,49 @@
+/* The font travels with the template (SIL Open Font Licence), so a render never depends on the internet. Latin letters only. */
+@font-face { font-family: Outfit; font-style: normal; font-weight: 100 900; font-display: block; src: url("outfit.woff2") format("woff2"); }
+/* Shared look for every template. All colour comes from the --t-* tokens that
+   kit.js derives from the theme; the only literals allowed here are white,
+   black and the red/green verdict colours set in kit.js. */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+#root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: rgb(var(--t-stage)); font-family: Outfit, ui-sans-serif, system-ui, sans-serif; color: #fff; }
+.fill { position: absolute; inset: 0; }
+.abs { position: absolute; }
+.center-row { position: absolute; left: 0; right: 0; display: flex; justify-content: center; align-items: baseline; }
+
+/* gradient text; padding below the baseline keeps g, p and y whole */
+.gt { display: inline-block; padding: 0.06em 0.03em 0.3em; margin-bottom: -0.24em; font-weight: 600; letter-spacing: -0.04em; line-height: 1; white-space: nowrap; -webkit-background-clip: text; background-clip: text; color: transparent; background-image: linear-gradient(180deg, #ffffff 35%, rgb(var(--t-mist)) 100%); }
+.gt.hot { background-image: linear-gradient(180deg, rgb(var(--t-pale-rgb)) 0%, var(--t-edge) 45%, rgb(var(--t-glow)) 100%); }
+.shine { display: inline-block; font-weight: 800; letter-spacing: -0.04em; line-height: 1; white-space: nowrap; font-variant-numeric: tabular-nums; transform: skewX(-9deg); padding: 0.04em 0.08em 0.26em; margin-bottom: -0.22em; background-image: linear-gradient(105deg, var(--t-pale) 0%, #ffffff 18%, var(--t-edge) 36%, #ffffff 50%, var(--t-pale) 64%); background-size: 260% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+/* stage */
+.k-back, .k-grid { position: absolute; inset: 0; }
+.k-grid { filter: blur(3px); background-image: linear-gradient(rgba(255,255,255,0.055) 1.5px, transparent 1.5px), linear-gradient(90deg, rgba(255,255,255,0.055) 1.5px, transparent 1.5px); background-size: 108px 108px; -webkit-mask-image: radial-gradient(ellipse 85% 85% at 55% 45%, #000 30%, transparent 100%); mask-image: radial-gradient(ellipse 85% 85% at 55% 45%, #000 30%, transparent 100%); }
+.k-arch { position: absolute; inset: 0; filter: blur(16px); background-image: radial-gradient(ellipse 105% 167% at 50% 150%, transparent 79%, rgba(var(--t-glow),0.5) 83%, rgba(var(--t-pale-rgb),0.95) 86%, rgba(var(--t-glow),0.55) 90%, transparent 97%); }
+
+.halo { position: absolute; }
+.tile { position: absolute; perspective: 1200px; }
+.tile > .face { width: 100%; height: 100%; border: 3px solid var(--t-edge); box-shadow: 0 0 50px rgba(var(--t-glow),0.6), 0 30px 70px rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; background: linear-gradient(160deg, #fff, rgb(var(--t-mist))); overflow: hidden; }
+.tile > .face img { width: 62%; height: 62%; object-fit: contain; }
+.k-glass { position: absolute; display: flex; justify-content: center; align-items: center; }
+.k-pill { position: relative; overflow: hidden; }
+.k-pilltxt { position: absolute; left: 50%; top: 50%; display: flex; align-items: center; justify-content: center; font-weight: 500; letter-spacing: -0.035em; white-space: nowrap; }
+.k-lit { position: absolute; left: 20%; right: 20%; top: -2px; height: 5px; border-radius: 3px; background: linear-gradient(90deg, transparent, #fff, transparent); filter: blur(1.5px); }
+.verdict { position: absolute; display: flex; align-items: center; font-weight: 600; letter-spacing: -0.03em; white-space: nowrap; }
+.k-mark { position: absolute; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; }
+
+.step { --pt: 20px; --pr: 20px; --pb: 20px; --pl: 20px; --bw: 2px; --iw: calc(232px - var(--pl) - var(--pr)); --is: min(112px, var(--iw)); position: absolute; width: 232px; height: 330px; border-radius: var(--r, 34px); background: linear-gradient(205deg, rgba(var(--t-deep2),0.62) 0%, rgba(var(--t-panel),0.86) 52%, rgba(var(--t-glow),0.5) 118%); border: var(--bw) solid rgba(var(--t-pale-rgb),0.42); box-shadow: inset 0 0 60px rgba(var(--t-glow),0.22), 0 40px 90px rgba(0,0,0,0.55); }
+.step .glow { position: absolute; inset: 0; border-radius: inherit; background: radial-gradient(ellipse 70% 46% at 42% 60%, rgba(var(--t-glow),0.34), transparent 100%); }
+.step .rim { position: absolute; inset: calc(-1 * var(--bw)); border-radius: var(--r, 34px); border: var(--bw) solid transparent; background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(var(--t-pale-rgb),0.1) 18%, rgba(var(--t-pale-rgb),0.05) 80%, rgba(var(--t-pale-rgb),0.75)) border-box; -webkit-mask: linear-gradient(#000 0 0) padding-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; }
+.step .n { position: absolute; left: var(--pl); top: calc(var(--pt) - 12px); font-size: 42px; font-weight: 800; transform: skewX(-11deg); }
+.step .ic { position: absolute; left: calc(var(--pl) + (var(--iw) - var(--is)) / 2); top: calc(var(--pt) + 56px); width: var(--is); height: var(--is); color: rgb(var(--t-tint)); filter: drop-shadow(0 0 12px rgba(var(--t-glow),0.7)); }
+.step .cap { position: absolute; left: var(--pl); right: var(--pr); bottom: calc(var(--pb) + 16px); text-align: center; font-size: 24px; font-weight: 700; line-height: 1.22; white-space: pre; }
+.step .cap.hidden { filter: url(#pix7) blur(1.2px); }
+
+/* styled text: the gradient words sit over a stroked copy of themselves */
+.k-tw { position: relative; display: inline-block; }
+.k-tw > .k-under { position: absolute; left: 0; top: 0; background-image: none !important; filter: none !important; z-index: 0; paint-order: stroke fill; stroke-linejoin: round; -webkit-text-stroke-linejoin: round; }
+.k-tw > :not(.k-under) { position: relative; z-index: 1; }
+
+/* a part that hugs its content, so its selection outline is the size of what you see */
+.hug { display: inline-flex; align-items: baseline; border-radius: 12px; }
+.k-bgv { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }

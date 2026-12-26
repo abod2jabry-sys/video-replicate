@@ -1,0 +1,11 @@
+# Other people's footage and sounds with no stated licence are not published. See CHANGES.md.
+*.mp4
+*.webm
+*.mov
+*.jpg
+*.jpeg
+*.mp3
+catalogue/**/.tmp/
+__pycache__/
+*.pyc
+.DS_Store

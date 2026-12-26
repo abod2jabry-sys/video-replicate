@@ -1,0 +1,25 @@
+@font-face { font-family: Inter; src: url(assets/inter.woff2); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1920px; height: 1080px; background: #000; overflow: hidden; }
+#root { position: relative; width: 1920px; height: 1080px; overflow: hidden; color: #fff; font-family: Inter, sans-serif; font-weight: 700; --mark: #2b55ff; --ink: #e9f08c; --line: #5f84ff; }
+.sec { position: absolute; inset: 0; } [data-hidden] { display: none !important; }
+.k-bgv { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#bg { background: #000; }
+#grain { position: absolute; inset: -40px; background: url(assets/grain.png); opacity: 0.07; mix-blend-mode: overlay; pointer-events: none; }
+.map { position: absolute; inset: 0; overflow: hidden; background: #000; }
+#tilt { position: absolute; inset: 0; transform-origin: 50% 50%; }
+#world { position: absolute; left: 0; top: 0; transform-origin: 0 0; will-change: transform; }
+#world > img { position: absolute; left: 0; top: 0; display: block; }
+#msvg { position: absolute; left: 0; top: 0; }
+.halo { fill: none; stroke: var(--line); stroke-linejoin: round; } .h1 { stroke-width: 34; opacity: 0.14; } .h2 { stroke-width: 16; opacity: 0.3; } .edge { fill: none; stroke: var(--line); stroke-width: 4.5; stroke-linejoin: round; }
+.st { stroke: #ffffffcc; stroke-width: 2.2; stroke-linejoin: round; mix-blend-mode: screen; opacity: 0.3; } .st2 { opacity: 0.8; }
+.nm { font: 800 40px/1 Inter, sans-serif; fill: var(--ink); text-anchor: middle; paint-order: stroke; stroke: #00000099; stroke-width: 8px; stroke-linejoin: round; letter-spacing: 0.02em; }
+.wd { font: 700 26px/1 Inter, sans-serif; fill: var(--ink); text-anchor: middle; paint-order: stroke; stroke: #00000080; stroke-width: 6px; stroke-linejoin: round; }
+.clipw { position: absolute; left: 0; top: 0; } .bdg { position: absolute; border-radius: 50%; background: #ffffffff; display: grid; place-items: center; box-shadow: 0 0 0 3px #00000040, 0 10px 30px #00000080; }
+.bdg i { display: block; width: 58%; height: 58%; color: #17181c; } .bdg svg { stroke-width: 2; }
+.cloud { position: absolute; left: -160px; top: -90px; width: 2240px; height: 1260px; pointer-events: none; background: url(assets/m-clouds.jpg) center / cover; filter: grayscale(1) brightness(1.12) contrast(1.05); transform-origin: 50% 50%; } #cl1 { -webkit-mask-image: linear-gradient(90deg, #000 0 50%, #0000 68%); mask-image: linear-gradient(90deg, #000 0 50%, #0000 68%); } #cl2 { -webkit-mask-image: linear-gradient(270deg, #000 0 50%, #0000 68%); mask-image: linear-gradient(270deg, #000 0 50%, #0000 68%); } #cl3 { position: absolute; inset: -40px; background: #ffffffff; pointer-events: none; }
+#ttl { position: absolute; left: 0; right: 0; top: 250px; display: flex; flex-direction: column; align-items: center; gap: 34px; transform-origin: 50% 50%; }
+#tic { position: relative; overflow: hidden; width: 250px; height: 250px; border-radius: 50%; border: 18px solid #ff2b3dff; background: #000000a6; display: grid; place-items: center; color: var(--ink); box-shadow: 0 0 34px #ff2b3dcc, 0 0 110px #ff2b3d8c, inset 0 0 30px #ff2b3d66; } #tic svg { width: 56%; height: 56%; } #sweep { position: absolute; top: -20%; left: 0; width: 26%; height: 140%; background: linear-gradient(90deg, #ffffff00, #ffffffd9, #ffffff00); mix-blend-mode: screen; transform: skewX(-18deg); }
+#ttx { font: 900 110px/1 Inter, sans-serif; letter-spacing: 0.01em; text-transform: uppercase; white-space: nowrap; filter: drop-shadow(0 0 16px #ff8a1fcc) drop-shadow(0 0 46px #ff6a0080) drop-shadow(0 4px 0 #00000099); } #ttx span { display: inline-block; color: var(--mark); background: linear-gradient(180deg, #ff3b2fff 8%, var(--mark) 78%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; margin: 0 0.14em; }
+#endt { position: absolute; left: 0; right: 0; top: 478px; -webkit-text-stroke: 3px #00000066; paint-order: stroke fill; text-align: center; font: 900 112px/1 Inter, sans-serif; color: var(--ink); text-shadow: 0 0 34px #ffffffcc, 0 0 8px #ffffffff, 0 5px 0 #00000080; text-transform: uppercase; white-space: nowrap; }
+.map::after { content: ""; position: absolute; inset: 0; box-shadow: inset 0 0 260px 40px #000000b3; pointer-events: none; }

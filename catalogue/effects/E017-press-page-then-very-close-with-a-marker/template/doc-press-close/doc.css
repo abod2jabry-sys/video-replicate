@@ -1,0 +1,19 @@
+@font-face { font-family: Inter; src: url(assets/inter.woff2); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1920px; height: 1080px; background: #000; overflow: hidden; }
+#root { position: relative; width: 1920px; height: 1080px; overflow: hidden; color: #fff; font-family: Inter, sans-serif; font-weight: 700; --mark: #2b55ff; --ink: #e9f08c; --line: #5f84ff; }
+.sec { position: absolute; inset: 0; } [data-hidden] { display: none !important; }
+.k-bgv { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#bg { background: #000; }
+#grain { position: absolute; inset: -40px; background: url(assets/grain.png); opacity: 0.07; mix-blend-mode: overlay; pointer-events: none; }
+.press { position: absolute; inset: 0; background: var(--ink); overflow: hidden; color: var(--line); }
+#pw { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 50% 0; }
+#pw .org { position: absolute; left: 640px; top: 150px; display: flex; gap: 12px; align-items: center; font: 600 13px/1.2 Inter, sans-serif; } #pw .org i { width: 34px; height: 34px; border-radius: 50%; border: 3px solid #8a6a2aff; background: #e9d9a8ff; }
+#pw h1 { position: absolute; left: 640px; top: 214px; width: 700px; margin: 0; font: 500 37px/1.18 Georgia, "Times New Roman", serif; letter-spacing: -0.01em; }
+#pw .dt { position: absolute; left: 640px; top: 366px; font: 500 11px/1 Inter, sans-serif; opacity: 0.6; } #pw hr { position: absolute; left: 640px; top: 392px; width: 700px; margin: 0; border: 0; border-top: 1px solid #00000033; }
+#pw .bd { position: absolute; left: 640px; top: 422px; width: 700px; font: 400 13.5px/1.55 Georgia, "Times New Roman", serif; opacity: 0.55; } #pw .bd p { margin: 0 0 22px; }
+#pc { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 50% 50%; }
+#pc h1 { position: absolute; left: -420px; top: -4px; width: 3300px; margin: 0; font: 500 122px/1.2 Georgia, "Times New Roman", serif; letter-spacing: -0.01em; white-space: nowrap; }
+#pc .dt { position: absolute; left: 0; top: 318px; font: 500 46px/1 Inter, sans-serif; opacity: 0.45; } #pc hr { position: absolute; left: -100px; top: 388px; width: 2200px; margin: 0; border: 0; border-top: 3px solid #00000026; }
+#pc .bd { position: absolute; left: -330px; top: 440px; width: 3100px; font: 400 58px/1.55 Georgia, "Times New Roman", serif; } #pc .bd p { margin: 0 0 120px; }
+#pc .bd u { text-decoration: none; white-space: nowrap; background: linear-gradient(var(--mark), var(--mark)) no-repeat 0 55% / 0% 78%; padding: 0 8px; margin: 0 -8px; }

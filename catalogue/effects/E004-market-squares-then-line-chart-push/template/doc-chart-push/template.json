@@ -1,0 +1,230 @@
+{
+  "id": "doc-chart-push",
+  "name": "Documentary: market squares, then line chart push",
+  "format": 1,
+  "description": "A market grid of sixty small coloured squares, green to red. Seven of them turn blue one after the other, grow into big tiles with a blue glow while the rest go dark, and hold. Cut to a thin line chart on black with a serif title: the line draws itself flat, the camera pushes into the last part, a label marks where the rise starts, and a blue band grows with the line as it shoots up to the top label.",
+  "tags": [
+    {
+      "use": "documentary",
+      "situation": "A few names that carry a whole market, then the one line that took off."
+    },
+    {
+      "use": "data",
+      "situation": "a few names that carry a whole market, then the one number that took off"
+    },
+    {
+      "use": "proof",
+      "situation": "a valuation, a price, users, anything that was flat and then exploded"
+    },
+    {
+      "use": "dark archive",
+      "situation": "look family: thin light type and lines on black, cold blue accent"
+    },
+    {
+      "use": "16:9",
+      "situation": "YouTube and other landscape video"
+    }
+  ],
+  "placement": "full screen",
+  "category": "motion",
+  "by": "arizal",
+  "created": "2026-10-10",
+  "width": 1920,
+  "height": 1080,
+  "selfContained": false,
+  "duration": 10.1,
+  "madeBy": "apps/doc-edit/make_templates.py",
+  "sections": [
+    {
+      "id": "theme",
+      "label": "Theme",
+      "always": true,
+      "settings": [
+        {
+          "kind": "theme",
+          "defaults": {
+            "glow": "#1f4bff",
+            "edge": "#3d5cff",
+            "pale": "#ffffff"
+          }
+        }
+      ]
+    },
+    {
+      "id": "chart",
+      "label": "Squares and chart",
+      "from": 0,
+      "to": 10.1,
+      "settle": 9.6,
+      "settings": [
+        {
+          "kind": "string",
+          "id": "gridKeys",
+          "label": "The seven big names (separated by |)",
+          "default": "META|MSFT|AMZN|GOOG|AAPL|TSLA|NVDA",
+          "maxLength": 60
+        },
+        {
+          "kind": "string",
+          "id": "gridRest",
+          "label": "Names on the small squares (separated by spaces)",
+          "default": "V FLTR ORCL COST ADBE CSCO PEP KO JNJ XOM WMT HD BAC DELL ANET INTC IBM QCOM TXN AMD CRM NFLX DIS NKE MCD SBUX PFE MRK ABT TMO UNH CVX LIN CAT GE BA MMM HON UPS FDX T VZ CMCSA TMUS PYPL SQ SHOP UBER ABNB SNOW PLTR",
+          "maxLength": 400
+        },
+        {
+          "kind": "string",
+          "id": "chartTitle",
+          "label": "Chart title",
+          "default": "Nvidia Market Capitalisation",
+          "maxLength": 50
+        },
+        {
+          "kind": "string",
+          "id": "chartYears",
+          "label": "Years under the chart (first and last)",
+          "default": "2018 2026",
+          "maxLength": 12
+        },
+        {
+          "kind": "string",
+          "id": "chartTop",
+          "label": "Top of the scale",
+          "default": "$5T",
+          "maxLength": 8
+        },
+        {
+          "kind": "string",
+          "id": "chartA",
+          "label": "Label where the rise starts",
+          "default": "$600 Billion",
+          "maxLength": 32
+        },
+        {
+          "kind": "string",
+          "id": "chartB",
+          "label": "Label at the top",
+          "default": "$5 Trillion",
+          "maxLength": 31
+        },
+        {
+          "kind": "place",
+          "id": "chart"
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "label": "Sounds",
+      "always": true,
+      "settings": [
+        {
+          "kind": "sound",
+          "id": "sndBoom",
+          "label": "Boom",
+          "default": "../../../doc-chart-push/assets/sfx/dd-boom"
+        },
+        {
+          "kind": "sound",
+          "id": "sndClick",
+          "label": "Click",
+          "default": "../../../doc-chart-push/assets/sfx/dd-click"
+        },
+        {
+          "kind": "sound",
+          "id": "sndImpact",
+          "label": "Impact",
+          "default": "../../../doc-chart-push/assets/sfx/dd-impact"
+        },
+        {
+          "kind": "sound",
+          "id": "sndTick",
+          "label": "Tick",
+          "default": "../../../doc-chart-push/assets/sfx/dd-tick"
+        },
+        {
+          "kind": "sound",
+          "id": "sndWhoosh",
+          "label": "Whoosh",
+          "default": "../../../doc-chart-push/assets/sfx/dd-whoosh"
+        }
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "lane": "graphics",
+      "label": "Squares and chart",
+      "from": 0,
+      "to": 10.1,
+      "section": "chart"
+    }
+  ],
+  "cues": [
+    {
+      "role": "sndClick",
+      "at": 0.1,
+      "volume": 0.28,
+      "with": "chart"
+    },
+    {
+      "role": "sndBoom",
+      "at": 0.85,
+      "volume": 0.18,
+      "with": "chart"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 1.24,
+      "volume": 0.24,
+      "with": "chart"
+    },
+    {
+      "role": "sndImpact",
+      "at": 2.0,
+      "volume": 0.16,
+      "with": "chart"
+    },
+    {
+      "role": "sndTick",
+      "at": 4.61,
+      "volume": 0.2,
+      "with": "chart"
+    },
+    {
+      "role": "sndTick",
+      "at": 4.76,
+      "volume": 0.24,
+      "with": "chart"
+    },
+    {
+      "role": "sndTick",
+      "at": 5.12,
+      "volume": 0.2,
+      "with": "chart"
+    },
+    {
+      "role": "sndWhoosh",
+      "at": 6.79,
+      "volume": 0.26,
+      "with": "chart"
+    },
+    {
+      "role": "sndTick",
+      "at": 7.16,
+      "volume": 0.34,
+      "with": "chart"
+    },
+    {
+      "role": "sndTick",
+      "at": 8.09,
+      "volume": 0.24,
+      "with": "chart"
+    },
+    {
+      "role": "sndImpact",
+      "at": 9.32,
+      "volume": 0.24,
+      "with": "chart"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "doc-host-words",
+  "name": "Documentary: red line over the speaker, then dark",
+  "format": 1,
+  "description": "One red sentence appears all at once over the speaker: the key words in heavy capitals, the rest in light italic. After a beat the room cuts in one frame to a near-black ground with moving film grain and dark corners, and the same red line stays exactly where it was. No bounce, no fade. Mark the key words with [square brackets]. Set Background to your own video to replace the sample speaker.",
+  "tags": [
+    {
+      "use": "documentary",
+      "situation": "The one sentence of a section, said to camera."
+    },
+    {
+      "use": "talking head",
+      "situation": "the speaker says the key line to camera"
+    },
+    {
+      "use": "dark archive",
+      "situation": "look family: thin light type and lines on black, cold blue accent"
+    },
+    {
+      "use": "16:9",
+      "situation": "YouTube and other landscape video"
+    }
+  ],
+  "placement": "full screen",
+  "category": "text",
+  "by": "arizal",
+  "created": "2026-10-10",
+  "width": 1920,
+  "height": 1080,
+  "selfContained": false,
+  "duration": 5.0,
+  "madeBy": "apps/doc-edit/make_templates.py",
+  "sections": [
+    {
+      "id": "theme",
+      "label": "Theme",
+      "always": true,
+      "settings": [
+        {
+          "kind": "theme",
+          "defaults": {
+            "glow": "#ff1622",
+            "edge": "#5f84ff",
+            "pale": "#ffffff"
+          }
+        }
+      ]
+    },
+    {
+      "id": "words",
+      "label": "Words",
+      "from": 0,
+      "to": 5.0,
+      "settle": 3.2,
+      "settings": [
+        {
+          "kind": "string",
+          "id": "hostWords",
+          "label": "Sentence (mark the key words with [ ])",
+          "default": "[CHINA] has already [WON]",
+          "maxLength": 90
+        },
+        {
+          "kind": "place",
+          "id": "words"
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "label": "Sounds",
+      "always": true,
+      "settings": [
+        {
+          "kind": "sound",
+          "id": "sndBoom",
+          "label": "Boom",
+          "default": "../../../doc-host-words/assets/sfx/dd-boom"
+        }
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "lane": "graphics",
+      "label": "Words",
+      "from": 0,
+      "to": 5.0,
+      "section": "words"
+    }
+  ],
+  "cues": [
+    {
+      "role": "sndBoom",
+      "at": 2.0,
+      "volume": 0.16,
+      "with": "words"
+    }
+  ]
+}
